@@ -1,3 +1,75 @@
 [gd_scene format=3 uid="uid://c0mq8um0aekvr"]
 
+[ext_resource type="Script" uid="uid://7a7ms48yn8bf" path="res://control_panel.gd" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://bc2hl4d7cmb8k" path="res://camera_pivot.gd" id="2_0xm2m"]
+
+[sub_resource type="Environment" id="Environment_dcsxo"]
+background_mode = 1
+background_color = Color(0.59510094, 0.76492107, 0.8659116, 1)
+background_energy_multiplier = 1.1
+ambient_light_color = Color(0.8425067, 0.8598974, 0.8657681, 1)
+ambient_light_energy = 0.5
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.005
+volumetric_fog_emission = Color(0.7147358, 0.79027224, 0.82218033, 1)
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_ig7tw"]
+dof_blur_far_enabled = true
+dof_blur_far_distance = 7.0
+dof_blur_near_enabled = true
+dof_blur_near_distance = 3.0
+dof_blur_amount = 0.2
+
+[sub_resource type="BoxMesh" id="BoxMesh_ig7tw"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ig7tw"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_ig7tw"]
+data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dcsxo"]
+size = Vector3(0.41552734, 0.4050293, 0.38330078)
+
 [node name="Main" type="Node3D" unique_id=1486547354]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1193702168]
+environment = SubResource("Environment_dcsxo")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=66252579]
+
+[node name="ControlPanel" type="Panel" parent="CanvasLayer" unique_id=1994545424]
+offset_right = 374.0
+offset_bottom = 726.0
+script = ExtResource("1_ig7tw")
+metadata/_edit_use_anchors_ = true
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=1823772009]
+script = ExtResource("2_0xm2m")
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=1219258021]
+transform = Transform3D(1, 0, 0, 0, 0.81915206, 0.57357645, 0, -0.57357645, 0.81915206, -0.65, 3.75, 5)
+attributes = SubResource("CameraAttributesPractical_ig7tw")
+fov = 28.0
+size = 3.0
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=609800629]
+transform = Transform3D(0.8660254, 0, 0.5, -0.28678823, 0.81915206, 0.49673173, -0.40957603, -0.57357645, 0.7094065, 3.3885365, 3.9999995, 2.8139176)
+light_energy = 0.4
+shadow_enabled = true
+sky_mode = 1
+
+[node name="IslandRoot" type="Node3D" parent="." unique_id=930840164]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="IslandRoot" unique_id=1164827924]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0, 0)
+mesh = SubResource("BoxMesh_ig7tw")
+surface_material_override/0 = SubResource("StandardMaterial3D_ig7tw")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="IslandRoot/MeshInstance3D" unique_id=747697454]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="IslandRoot/MeshInstance3D/StaticBody3D" unique_id=645308497]
+shape = SubResource("ConcavePolygonShape3D_ig7tw")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="IslandRoot" unique_id=1148226592]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0.16359046, 0.88766456, 0)
+mesh = SubResource("BoxMesh_dcsxo")
