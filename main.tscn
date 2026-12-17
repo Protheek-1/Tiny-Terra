@@ -12,6 +12,7 @@ sun_curve = 0.06759377
 
 [sub_resource type="Sky" id="Sky_0xm2m"]
 sky_material = SubResource("ProceduralSkyMaterial_h2yge")
+process_mode = 3
 
 [sub_resource type="Environment" id="Environment_dcsxo"]
 background_mode = 2
@@ -52,11 +53,24 @@ environment = SubResource("Environment_dcsxo")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=66252579]
 
-[node name="ControlPanel" type="Panel" parent="CanvasLayer" unique_id=1994545424]
+[node name="ControlPanel" type="Panel" parent="CanvasLayer" unique_id=1994545424 node_paths=PackedStringArray("sun_light", "world_env")]
 offset_right = 374.0
 offset_bottom = 726.0
 script = ExtResource("1_ig7tw")
+sun_light = NodePath("../../DirectionalLight3D")
+world_env = NodePath("../../WorldEnvironment")
 metadata/_edit_use_anchors_ = true
+
+[node name="TimeSlider" type="HSlider" parent="CanvasLayer/ControlPanel" unique_id=336466684]
+layout_mode = 0
+offset_left = 38.0
+offset_top = 166.0
+offset_right = 346.0
+offset_bottom = 182.0
+min_value = 4.0
+max_value = 20.0
+step = 0.05
+value = 4.0
 
 [node name="CameraPivot" type="Node3D" parent="." unique_id=1823772009]
 script = ExtResource("2_0xm2m")
@@ -69,22 +83,22 @@ size = 3.0
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=609800629]
 transform = Transform3D(0.8660254, 0, 0.5, -0.28678823, 0.81915206, 0.49673173, -0.40957603, -0.57357645, 0.7094065, 3.3885365, 3.9999995, 2.8139176)
-light_color = Color(0.96916157, 0.9715187, 0.97049636, 1)
+light_color = Color(0.99430805, 0.9734885, 0.8863258, 1)
 shadow_enabled = true
 shadow_blur = 1.25
 
 [node name="IslandRoot" type="Node3D" parent="." unique_id=930840164]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="IslandRoot" unique_id=1164827924]
-transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -0.019976541, 0.31555176, 0.04350978)
+[node name="IslandBase" type="MeshInstance3D" parent="IslandRoot" unique_id=1164827924]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0, 0)
 mesh = SubResource("BoxMesh_ig7tw")
 surface_material_override/0 = SubResource("StandardMaterial3D_ig7tw")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="IslandRoot/MeshInstance3D" unique_id=747697454]
+[node name="StaticBody3D" type="StaticBody3D" parent="IslandRoot/IslandBase" unique_id=747697454]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="IslandRoot/MeshInstance3D/StaticBody3D" unique_id=645308497]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="IslandRoot/IslandBase/StaticBody3D" unique_id=645308497]
 shape = SubResource("ConcavePolygonShape3D_ig7tw")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="IslandRoot" unique_id=1148226592]
-transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0.03790927, 0.59409213, 0.22714803)
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0.25213665, 0)
 mesh = SubResource("BoxMesh_dcsxo")

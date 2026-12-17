@@ -1,12 +1,69 @@
 extends Panel
+@export var sun_light: DirectionalLight3D
+@export var world_env: WorldEnvironment
+@onready var time_slider: HSlider = $TimeSlider
+var _hours: Array[float] = [0.0, 5.0, 6.5, 12.0, 17.5, 19.5, 24.0]
 
+var _sky_top_colors: Array[Color] = [
+	Color("#0b1021"),
+	Color("#1a284d"),
+	Color("5283b3ff"),
+	Color("#66a3e0"),
+	Color("#364575"),
+	Color("#151e3b"),
+	Color("#0b1021"),
+]
+var _horizon_colors: Array[Color] = [
+	Color("#18223d"),
+	Color("#4a4e78"),
+	Color("#fad6c8"),
+	Color("#dcebf7"),
+	Color("#eb7a59"),
+	Color("#2c385e"),
+	Color("18223d"),
+]
+var _light_colors: Array[Color] = [
+	Color("#4d699e"),
+	Color("#7589bf"),
+	Color("#fff0e0"),
+	Color("#ffffff"),
+	Color("#ff9966"),
+	Color("#5c74ad"),
+	Color("#4d699e"),
+]
+var _light_energies: Array[float] = [0.28, 0.55, 0.85, 1.05, 0.85, 0.55, 0.28]
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	time_slider.value_changed.connect(_on_time_changed)
+	_on_time_changed(time_slider.value)
 
+func _on_time_changed(hour: float) -> void:
+	if sun_light:
+		var day_t := clampf((hour - 6.0) / 12.0, 0.0, 1.0)
+		var pitch_deg := lerpf(15.0, -38.0, sin(day_t * PI))
+		var yaw_deg := lerpf(-125.0, -235.0, day_t)
+		sun_light.rotation_degrees = Vector3(pitch_deg, yaw_deg, -18.0)
+		sun_light.light_color = _sample_gradient(_light_colors, hour)
+		sun_light.light_energy = _sample_float(_light_energies, hour)
+	if world_env and world_env.environment and world_env.environment.sky:
+		var sky_mat := world_env.environment.sky.sky_material as ProceduralSkyMaterial
+		if sky_mat:
+			var top_col := _sample_gradient(_sky_top_colors, hour)
+			var hor_col := _sample_gradient(_horizon_colors, hour)
+			sky_mat.sky_top_color = top_col
+			sky_mat.sky_horizon_color = hor_col
+			sky_mat.ground_horizon_color = hor_col
+			sky_mat.ground_bottom_color = top_col.lerp(hor_col, 0.5)
+func _sample_gradient(colors: Array[Color], hour: float) -> Color:
+	for i in range(_hours.size() - 1):
+		if hour <= _hours[i + 1]:
+			var local_t := inverse_lerp(_hours[i], _hours[i + 1], hour)
+			return colors[i].lerp(colors[i+1], local_t)
+	return colors[-1]
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
- 
+func _sample_float(vals: Array[float], hour: float) -> float:
+	for i in range(_hours.size() - 1):
+		if hour <= _hours[i+1]:
+			var local_t := inverse_lerp(_hours[i], _hours[i + 1], hour)
+			return lerpf(vals[i] ,vals[i+1], local_t)
+	return vals[-1]
