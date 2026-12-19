@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://diivnwn5war3n"]
+
+[ext_resource type="Script" uid="uid://7a7ms48yn8bf" path="res://control_panel.gd" id="1_3vi8l"]
+[ext_resource type="Script" uid="uid://bc2hl4d7cmb8k" path="res://camera_pivot.gd" id="2_8rhti"]
+
+[sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_ohhpf"]
+dof_blur_far_distance = 7.0
+dof_blur_near_distance = 3.0
+dof_blur_amount = 0.2
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_3vi8l"]
+sky_top_color = Color(0.4, 0.6392157, 0.8784314, 1)
+sky_horizon_color = Color(0.8627451, 0.92156863, 0.96862745, 1)
+ground_bottom_color = Color(0.6509804, 0.78431374, 0.9098039, 1)
+ground_horizon_color = Color(0.8627451, 0.92156863, 0.96862745, 1)
+sun_curve = 0.06759377
+
+[sub_resource type="Sky" id="Sky_0xm2m"]
+sky_material = SubResource("ProceduralSkyMaterial_3vi8l")
+process_mode = 3
+
+[sub_resource type="Environment" id="Environment_8rhti"]
+background_mode = 2
+background_color = Color(0.59510094, 0.76492107, 0.8659116, 1)
+background_energy_multiplier = 1.1
+sky = SubResource("Sky_0xm2m")
+ambient_light_color = Color(1, 1, 1, 1)
+ambient_light_energy = 0.5
+ssao_enabled = true
+ssil_enabled = true
+glow_enabled = true
+glow_intensity = 0.5
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.005
+volumetric_fog_emission = Color(0.7147358, 0.79027224, 0.82218033, 1)
+
+[node name="Base" type="Node" unique_id=1124491193]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=944686639]
+
+[node name="ControlPanel" type="Panel" parent="CanvasLayer" unique_id=1538451615 node_paths=PackedStringArray("sun_light", "world_env")]
+offset_right = 374.0
+offset_bottom = 726.0
+script = ExtResource("1_3vi8l")
+sun_light = NodePath("../../DirectionalLight3D")
+world_env = NodePath("../../WorldEnvironment")
+metadata/_edit_use_anchors_ = true
+
+[node name="TimeSlider" type="HSlider" parent="CanvasLayer/ControlPanel" unique_id=2133232714]
+layout_mode = 0
+offset_left = 38.0
+offset_top = 166.0
+offset_right = 346.0
+offset_bottom = 182.0
+min_value = 4.0
+max_value = 20.0
+step = 0.05
+value = 4.0
+metadata/_edit_use_anchors_ = true
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=641260992]
+script = ExtResource("2_8rhti")
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=1840923795]
+transform = Transform3D(1, 0, 0, 0, 0.9848077, 0.17364818, 0, -0.17364818, 0.9848077, -0.65, 1.2, 5)
+attributes = SubResource("CameraAttributesPractical_ohhpf")
+fov = 28.0
+size = 3.0
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2078677874]
+transform = Transform3D(0.8660254, 0, 0.5, -0.28678823, 0.81915206, 0.49673173, -0.40957603, -0.57357645, 0.7094065, 3.3885365, 3.9999995, 2.8139176)
+light_color = Color(0.99430805, 0.9734885, 0.8863258, 1)
+shadow_enabled = true
+shadow_blur = 1.25
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1761358906]
+environment = SubResource("Environment_8rhti")

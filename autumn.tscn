@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bx6rl038xi17a"]
+
+[ext_resource type="PackedScene" uid="uid://diivnwn5war3n" path="res://base.tscn" id="1_aoopd"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_n3y7j"]
+size = Vector3(1.5585938, 0.36889648, 1.5950928)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_aoopd"]
+albedo_color = Color(0.5394891, 0.72589344, 0.44355202, 1)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_nv880"]
+data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7hgu1"]
+size = Vector3(0.12866211, 0.09118652, 0.13195801)
+
+[node name="Autumn" type="Node3D" unique_id=1139437169]
+
+[node name="IslandRoot" type="Node3D" parent="." unique_id=62928699]
+
+[node name="IslandBase" type="MeshInstance3D" parent="IslandRoot" unique_id=700528534]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0, 0)
+mesh = SubResource("BoxMesh_n3y7j")
+surface_material_override/0 = SubResource("StandardMaterial3D_aoopd")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="IslandRoot/IslandBase" unique_id=82598992]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="IslandRoot/IslandBase/StaticBody3D" unique_id=480307216]
+shape = SubResource("ConcavePolygonShape3D_nv880")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="IslandRoot" unique_id=395316249]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0.25213665, 0)
+mesh = SubResource("BoxMesh_7hgu1")
+
+[node name="Base" parent="." unique_id=1124491193 instance=ExtResource("1_aoopd")]

@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://1xb4o0pd8y6y"]
+
+[ext_resource type="PackedScene" uid="uid://diivnwn5war3n" path="res://base.tscn" id="1_ka4py"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_ie264"]
+size = Vector3(1.5585938, 0.36889648, 1.5950928)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ka4py"]
+albedo_color = Color(0.5394891, 0.72589344, 0.44355202, 1)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_boyml"]
+data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_hpppm"]
+size = Vector3(0.12866211, 0.09118652, 0.13195801)
+
+[node name="Spring" type="Node3D" unique_id=355110989]
+
+[node name="IslandRoot" type="Node3D" parent="." unique_id=1295305530]
+
+[node name="IslandBase" type="MeshInstance3D" parent="IslandRoot" unique_id=1244559512]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0, 0)
+mesh = SubResource("BoxMesh_ie264")
+surface_material_override/0 = SubResource("StandardMaterial3D_ka4py")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="IslandRoot/IslandBase" unique_id=1201140961]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="IslandRoot/IslandBase/StaticBody3D" unique_id=1364931292]
+shape = SubResource("ConcavePolygonShape3D_boyml")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="IslandRoot" unique_id=692262963]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0.25213665, 0)
+mesh = SubResource("BoxMesh_hpppm")
+
+[node name="Base" parent="." unique_id=1124491193 instance=ExtResource("1_ka4py")]
