@@ -58,6 +58,22 @@ step = 0.05
 value = 4.0
 metadata/_edit_use_anchors_ = true
 
+[node name="OptionButton" type="OptionButton" parent="CanvasLayer/ControlPanel" unique_id=896904899]
+layout_mode = 0
+offset_left = 139.0
+offset_top = 59.0
+offset_right = 245.0
+offset_bottom = 90.0
+item_count = 4
+popup/item_0/text = "Spring"
+popup/item_0/id = 0
+popup/item_1/text = "Summer"
+popup/item_1/id = 1
+popup/item_2/text = "Autumn"
+popup/item_2/id = 2
+popup/item_3/text = "Winter"
+popup/item_3/id = 3
+
 [node name="CameraPivot" type="Node3D" parent="." unique_id=641260992]
 script = ExtResource("2_8rhti")
 
