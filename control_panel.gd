@@ -6,11 +6,11 @@ var _hours: Array[float] = [0.0, 5.0, 6.5, 12.0, 17.5, 19.5, 24.0]
 
 var _sky_top_colors: Array[Color] = [
 	Color("#0b1021"),
-	Color("#1a284d"),
-	Color("5283b3ff"),
+	Color("22325eff"),
+	Color("5d8fc0ff"),
 	Color("#66a3e0"),
-	Color("#364575"),
-	Color("#151e3b"),
+	Color("4f629eff"),
+	Color("2a3866ff"),
 	Color("#0b1021"),
 ]
 var _horizon_colors: Array[Color] = [
@@ -19,7 +19,7 @@ var _horizon_colors: Array[Color] = [
 	Color("#fad6c8"),
 	Color("#dcebf7"),
 	Color("#eb7a59"),
-	Color("#2c385e"),
+	Color("453c3bff"),
 	Color("18223d"),
 ]
 var _light_colors: Array[Color] = [
@@ -28,10 +28,10 @@ var _light_colors: Array[Color] = [
 	Color("#fff0e0"),
 	Color("#ffffff"),
 	Color("#ff9966"),
-	Color("#5c74ad"),
+	Color("78766eff"),
 	Color("#4d699e"),
 ]
-var _light_energies: Array[float] = [0.28, 0.55, 0.85, 1.05, 0.85, 0.55, 0.28]
+var _light_energies: Array[float] = [0.48, 0.75, 0.95, 1.05, 0.95, 0.75, 0.48]
 
 func _ready() -> void:
 	time_slider.value_changed.connect(_on_time_changed)
