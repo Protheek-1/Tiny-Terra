@@ -32,7 +32,7 @@ var _light_colors: Array[Color] = [
 	Color("78766eff"),
 	Color("#4d699e"),
 ]
-var _light_energies: Array[float] = [0.48, 0.75, 0.95, 1.05, 0.95, 0.75, 0.48]
+var _light_energies: Array[float] = [0.38, 0.75, 0.95, 1.05, 0.95, 0.75, 0.38]
 
 
 func _ready() -> void:
