@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://diivnwn5war3n" path="res://base.tscn" id="1_aoopd"]
 [ext_resource type="PackedScene" uid="uid://c1h2u1v50a0it" path="res://Pine Tree Autumn by Quaternius - n0X3N2yUFL.glb" id="1_nv880"]
+[ext_resource type="PackedScene" uid="uid://bb7mwchiipktq" path="res://Small Pumpkin by Kay Lousberg - KnfqSrTtUX.glb" id="2_7hgu1"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qbjac"]
 resource_name = "dirt"
@@ -229,6 +230,33 @@ mesh = SubResource("ArrayMesh_7hgu1")
 [node name="Floor" type="MeshInstance3D" parent="IslandRoot" unique_id=409195629]
 transform = Transform3D(0.9394026, 0, -0.3428161, 0, 1, 0, 0.3428161, 0, 0.9394026, 0, 0.17889524, 0)
 mesh = SubResource("CylinderMesh_nv880")
+
+[node name="Root Scene11" parent="IslandRoot" unique_id=1933116505 instance=ExtResource("2_7hgu1")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, -0.30642495, 0.17924646, 0.5642066)
+
+[node name="Root Scene12" parent="IslandRoot" unique_id=1437125415 instance=ExtResource("2_7hgu1")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0.26599053, 0.17924646, 0.35432094)
+
+[node name="Root Scene13" parent="IslandRoot" unique_id=1590637931 instance=ExtResource("2_7hgu1")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, -0.640334, 0.17924646, -0.116331816)
+
+[node name="Root Scene14" parent="IslandRoot" unique_id=2027351770 instance=ExtResource("2_7hgu1")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, -0.30324483, 0.17924646, -0.5997049)
+
+[node name="Root Scene15" parent="IslandRoot" unique_id=1770355853 instance=ExtResource("2_7hgu1")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0.3772936, 0.17924646, -0.76188934)
+
+[node name="Root Scene16" parent="IslandRoot" unique_id=1715236594 instance=ExtResource("2_7hgu1")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0.02748394, 0.17924646, -0.16085303)
+
+[node name="Root Scene17" parent="IslandRoot" unique_id=1834598126 instance=ExtResource("2_7hgu1")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0.8225055, 0.17924646, 0.45926368)
+
+[node name="Root Scene18" parent="IslandRoot" unique_id=1295893673 instance=ExtResource("2_7hgu1")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 0.6317005, 0.17924646, -0.17039329)
+
+[node name="Root Scene19" parent="IslandRoot" unique_id=1752833650 instance=ExtResource("2_7hgu1")]
+transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, -0.79297817, 0.17924646, 0.46562386)
 
 [node name="Base" parent="." unique_id=1124491193 instance=ExtResource("1_aoopd")]
 
