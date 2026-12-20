@@ -3,6 +3,8 @@ extends Panel
 @export var world_env: WorldEnvironment
 @onready var time_slider: HSlider = $TimeSlider
 @onready var season_selection: OptionButton = $SeasonSelection
+@onready var fog_slider: HSlider = $FogSlider
+@onready var bloom_slider: HSlider = $BloomSlider
 var _hours: Array[float] = [0.0, 5.0, 6.5, 12.0, 17.5, 19.5, 24.0]
 
 var _sky_top_colors: Array[Color] = [
@@ -39,14 +41,18 @@ func _ready() -> void:
 	time_slider.value = GlobalState.current_time
 	$SeasonSelection.selected = GlobalState.selected_season
 	time_slider.value_changed.connect(_on_time_changed)
+	fog_slider.value_changed.connect(_on_fog_changed)
+	bloom_slider.value_changed.connect(_on_bloom_changed)
 	_on_time_changed(time_slider.value)
+	_on_fog_changed(fog_slider.value)
+	_on_bloom_changed(bloom_slider.value)
 
 func _on_time_changed(hour: float) -> void:
 	GlobalState.current_time = hour
 	if sun_light:
 		var day_t := clampf((hour - 6.0) / 12.0, 0.0, 1.0)
 		var pitch_deg := lerpf(15.0, -38.0, sin(day_t * PI))
-		var yaw_deg := lerpf(-125.0, -235.0, day_t)
+		var yaw_deg := lerpf(55.0, -55.0, day_t)
 		sun_light.rotation_degrees = Vector3(pitch_deg, yaw_deg, -18.0)
 		sun_light.light_color = _sample_gradient(_light_colors, hour)
 		sun_light.light_energy = _sample_float(_light_energies, hour)
@@ -59,6 +65,15 @@ func _on_time_changed(hour: float) -> void:
 			sky_mat.sky_horizon_color = hor_col
 			sky_mat.ground_horizon_color = hor_col
 			sky_mat.ground_bottom_color = top_col.lerp(hor_col, 0.5)
+			
+func _on_fog_changed(value: float) -> void:
+	if world_env and world_env.environment:
+		world_env.environment.volumetric_fog_density = value
+
+func _on_bloom_changed(glowy: float) -> void:
+	if world_env and world_env.environment:
+		world_env.environment.glow_bloom = glowy
+
 func _sample_gradient(colors: Array[Color], hour: float) -> Color:
 	for i in range(_hours.size() - 1):
 		if hour <= _hours[i + 1]:

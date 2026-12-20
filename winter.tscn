@@ -248,6 +248,10 @@ mesh = SubResource("CapsuleMesh_dcsxo")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5411695, 0.12288478, 0.26112407)
 mesh = SubResource("CapsuleMesh_dcsxo")
 
+[node name="MeshInstance3D8" type="MeshInstance3D" parent="IslandRoot" unique_id=375915243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7196278, 0.12288478, 0.5296657)
+mesh = SubResource("CapsuleMesh_dcsxo")
+
 [node name="MeshInstance3D3" type="MeshInstance3D" parent="IslandRoot" unique_id=67105656]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21283281, 0.12288478, -0.53899753)
 mesh = SubResource("CapsuleMesh_dcsxo")
