@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://bmgytogxtfh1k" path="res://Tree by konta johanna - bk19zLgwVAW.glb" id="1_boyml"]
 [ext_resource type="PackedScene" uid="uid://diivnwn5war3n" path="res://base.tscn" id="1_ka4py"]
 [ext_resource type="ArrayMesh" uid="uid://boyii4cvukmxt" path="res://grass_mesh.res" id="2_hpppm"]
+[ext_resource type="Shader" uid="uid://2hiib7pbmdqq" path="res://wind_sway.gdshader" id="2_xjfja"]
 [ext_resource type="ArrayMesh" uid="uid://d1l4kdr05jl4p" path="res://flower_petal.res" id="3_gvkgp"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qbjac"]
@@ -86,6 +87,78 @@ shadow_mesh = SubResource("ArrayMesh_bceua")
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_boyml"]
 data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_cjq2r"]
+render_priority = 0
+shader = ExtResource("2_xjfja")
+shader_parameter/albedo_color = Color(0.9137255, 0.30588236, 0.5529412, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5mrsx"]
+render_priority = 0
+shader = ExtResource("2_xjfja")
+shader_parameter/albedo_color = Color(0.9137255, 0.30588236, 0.5529412, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1ebh5"]
+render_priority = 0
+shader = ExtResource("2_xjfja")
+shader_parameter/albedo_color = Color(0.9137255, 0.30588236, 0.5529412, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_r7616"]
+render_priority = 0
+shader = ExtResource("2_xjfja")
+shader_parameter/albedo_color = Color(0.9137255, 0.30588236, 0.5529412, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_nbaxe"]
+render_priority = 0
+shader = ExtResource("2_xjfja")
+shader_parameter/albedo_color = Color(0.9137255, 0.30588236, 0.5529412, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5o5s0"]
+render_priority = 0
+shader = ExtResource("2_xjfja")
+shader_parameter/albedo_color = Color(0.9137255, 0.30588236, 0.5529412, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_04x5w"]
+render_priority = 0
+shader = ExtResource("2_xjfja")
+shader_parameter/albedo_color = Color(0.9137255, 0.30588236, 0.5529412, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yrldq"]
+render_priority = 0
+shader = ExtResource("2_xjfja")
+shader_parameter/albedo_color = Color(0.9137255, 0.30588236, 0.5529412, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
 [sub_resource type="MultiMesh" id="MultiMesh_xjfja"]
 transform_format = 1
 instance_count = 1600
@@ -120,26 +193,50 @@ shape = SubResource("ConcavePolygonShape3D_boyml")
 [node name="Tree by konta johanna - bk19zLgwVAW" parent="IslandRoot" unique_id=1461081114 instance=ExtResource("1_boyml")]
 transform = Transform3D(0.005, 0, 0, 0, 0.005, 0, 0, 0, 0.005, -0.037960112, 0.12398863, 0.7771246)
 
+[node name="??????????" parent="IslandRoot/Tree by konta johanna - bk19zLgwVAW" index="0" unique_id=1897015083]
+surface_material_override/1 = SubResource("ShaderMaterial_cjq2r")
+
 [node name="Tree by konta johanna - bk19zLgwVAW2" parent="IslandRoot" unique_id=774817790 instance=ExtResource("1_boyml")]
 transform = Transform3D(0.004622014, 0, 0.001907089, 0, 0.005, 0, -0.001907089, 0, 0.004622014, 0.7234555, 0.12398863, 0.003090918)
+
+[node name="??????????" parent="IslandRoot/Tree by konta johanna - bk19zLgwVAW2" index="0" unique_id=1897015083]
+surface_material_override/1 = SubResource("ShaderMaterial_5mrsx")
 
 [node name="Tree by konta johanna - bk19zLgwVAW3" parent="IslandRoot" unique_id=728370851 instance=ExtResource("1_boyml")]
 transform = Transform3D(0.0045650196, 0, -0.0020397536, 0, 0.005, 0, 0.0020397536, 0, 0.0045650196, -0.15441781, 0.12398863, -0.68731326)
 
+[node name="??????????" parent="IslandRoot/Tree by konta johanna - bk19zLgwVAW3" index="0" unique_id=1897015083]
+surface_material_override/1 = SubResource("ShaderMaterial_1ebh5")
+
 [node name="Tree by konta johanna - bk19zLgwVAW4" parent="IslandRoot" unique_id=707798340 instance=ExtResource("1_boyml")]
 transform = Transform3D(0.001221882, 0, -0.004848402, 0, 0.005, 0, 0.004848402, 0, 0.001221882, -0.6458047, 0.12398863, -0.17988116)
+
+[node name="??????????" parent="IslandRoot/Tree by konta johanna - bk19zLgwVAW4" index="0" unique_id=1897015083]
+surface_material_override/1 = SubResource("ShaderMaterial_r7616")
 
 [node name="Tree by konta johanna - bk19zLgwVAW5" parent="IslandRoot" unique_id=565981400 instance=ExtResource("1_boyml")]
 transform = Transform3D(-0.0023357498, 0, -0.004420891, 0, 0.005, 0, 0.004420891, 0, -0.0023357498, -0.41990066, 0.12398863, 0.38570952)
 
+[node name="??????????" parent="IslandRoot/Tree by konta johanna - bk19zLgwVAW5" index="0" unique_id=1897015083]
+surface_material_override/1 = SubResource("ShaderMaterial_nbaxe")
+
 [node name="Tree by konta johanna - bk19zLgwVAW6" parent="IslandRoot" unique_id=469557166 instance=ExtResource("1_boyml")]
 transform = Transform3D(-0.0003492519, 0, -0.0049877875, 0, 0.005, 0, 0.0049877875, 0, -0.0003492519, -0.2410332, 0.12398863, -0.26450306)
+
+[node name="??????????" parent="IslandRoot/Tree by konta johanna - bk19zLgwVAW6" index="0" unique_id=1897015083]
+surface_material_override/1 = SubResource("ShaderMaterial_5o5s0")
 
 [node name="Tree by konta johanna - bk19zLgwVAW7" parent="IslandRoot" unique_id=2025520765 instance=ExtResource("1_boyml")]
 transform = Transform3D(-0.0015846706, 0, -0.0047422377, 0, 0.005, 0, 0.0047422377, 0, -0.0015846706, 0.4521222, 0.12398863, -0.5734037)
 
+[node name="??????????" parent="IslandRoot/Tree by konta johanna - bk19zLgwVAW7" index="0" unique_id=1897015083]
+surface_material_override/1 = SubResource("ShaderMaterial_04x5w")
+
 [node name="Tree by konta johanna - bk19zLgwVAW8" parent="IslandRoot" unique_id=764062267 instance=ExtResource("1_boyml")]
 transform = Transform3D(-0.0015846706, 0, -0.0047422377, 0, 0.005, 0, 0.0047422377, 0, -0.0015846706, 0.17092156, 0.12398863, 0.3408504)
+
+[node name="??????????" parent="IslandRoot/Tree by konta johanna - bk19zLgwVAW8" index="0" unique_id=1897015083]
+surface_material_override/1 = SubResource("ShaderMaterial_yrldq")
 
 [node name="GrassGenerator" type="MultiMeshInstance3D" parent="IslandRoot" unique_id=886499656]
 cast_shadow = 0
@@ -154,7 +251,7 @@ cast_shadow = 0
 mesh = ExtResource("2_hpppm")
 
 [node name="FlowerMesh" type="MeshInstance3D" parent="IslandRoot" unique_id=1056162291]
-transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0.36979803, 0)
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0.15897259, 0)
 cast_shadow = 0
 mesh = ExtResource("3_gvkgp")
 
@@ -165,3 +262,10 @@ mesh = SubResource("CylinderMesh_hpppm")
 [node name="Base" parent="." unique_id=1124491193 instance=ExtResource("1_ka4py")]
 
 [editable path="IslandRoot/Tree by konta johanna - bk19zLgwVAW"]
+[editable path="IslandRoot/Tree by konta johanna - bk19zLgwVAW2"]
+[editable path="IslandRoot/Tree by konta johanna - bk19zLgwVAW3"]
+[editable path="IslandRoot/Tree by konta johanna - bk19zLgwVAW4"]
+[editable path="IslandRoot/Tree by konta johanna - bk19zLgwVAW5"]
+[editable path="IslandRoot/Tree by konta johanna - bk19zLgwVAW6"]
+[editable path="IslandRoot/Tree by konta johanna - bk19zLgwVAW7"]
+[editable path="IslandRoot/Tree by konta johanna - bk19zLgwVAW8"]

@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://vdgagbb6yeae" path="res://Flower by Zoe XR - 9dubDMkAcZ5.glb" id="1_w10m1"]
 [ext_resource type="PackedScene" uid="uid://b65lrebftxfm2" path="res://Tree by Marc Solà - 6Yjt8nIwLsD.glb" id="2_e0ey6"]
 [ext_resource type="PackedScene" uid="uid://carh4m3522ipn" path="res://Desert marigold by Poly by Google - dYQFgjU5Eqx.glb" id="2_t8hod"]
+[ext_resource type="Shader" uid="uid://2hiib7pbmdqq" path="res://wind_sway.gdshader" id="5_voqou"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qbjac"]
 resource_name = "dirt"
@@ -138,6 +139,15 @@ bottom_radius = 1.0
 height = 0.001
 radial_segments = 9
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_voqou"]
+render_priority = 0
+shader = ExtResource("5_voqou")
+shader_parameter/albedo_color = Color(0.44423172, 0.69257313, 0.30455434, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.08
+shader_parameter/height_start = 0.0
+
 [node name="Summer" type="Node3D" unique_id=1486547354]
 
 [node name="IslandRoot" type="Node3D" parent="." unique_id=930840164]
@@ -234,17 +244,42 @@ transform = Transform3D(0.017965838, 0, 0.024025586, 0, 0.030000009, 0, -0.02402
 [node name="Tree by Marc Solà - 6Yjt8nIwLsD" parent="." unique_id=1572017711 instance=ExtResource("2_e0ey6")]
 transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, -0.75698406, 0.6755024, 0.08780241)
 
-[node name="Tree by Marc Solà - 6Yjt8nIwLsD2" parent="." unique_id=220936486 instance=ExtResource("2_e0ey6")]
-transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, -0.31384498, 0.6755024, -0.41410637)
+[node name="Node" parent="Tree by Marc Solà - 6Yjt8nIwLsD" index="0" unique_id=1425305551]
+surface_material_override/0 = SubResource("ShaderMaterial_voqou")
 
-[node name="Tree by Marc Solà - 6Yjt8nIwLsD3" parent="." unique_id=493429190 instance=ExtResource("2_e0ey6")]
-transform = Transform3D(0.1791059, 0, -0.3576606, 0, 0.4, 0, 0.3576606, 0, 0.1791059, 0.33557394, 0.6755024, -0.6018603)
+[node name="Tree by Marc Solà - 6Yjt8nIwLsD2" parent="." unique_id=288530885 instance=ExtResource("2_e0ey6")]
+transform = Transform3D(0.36008736, 0, -0.17417549, 0, 0.4, 0, 0.17417549, 0, 0.36008736, -0.42141443, 0.6755024, -0.55115867)
 
-[node name="Tree by Marc Solà - 6Yjt8nIwLsD4" parent="." unique_id=934030635 instance=ExtResource("2_e0ey6")]
-transform = Transform3D(0.1791059, 0, -0.3576606, 0, 0.4, 0, 0.3576606, 0, 0.1791059, 0.44545454, 0.6755024, 0.47543526)
+[node name="Node" parent="Tree by Marc Solà - 6Yjt8nIwLsD2" index="0" unique_id=1425305551]
+surface_material_override/0 = SubResource("ShaderMaterial_voqou")
 
-[node name="Tree by Marc Solà - 6Yjt8nIwLsD5" parent="." unique_id=1565953290 instance=ExtResource("2_e0ey6")]
-transform = Transform3D(0.3718673, 0, -0.14735922, 0, 0.4, 0, 0.14735922, 0, 0.3718673, -0.2232753, 0.6755024, 0.5496849)
+[node name="Tree by Marc Solà - 6Yjt8nIwLsD3" parent="." unique_id=1699913803 instance=ExtResource("2_e0ey6")]
+transform = Transform3D(0.38887244, 0, -0.09369227, 0, 0.39999998, 0, 0.09369227, 0, 0.38887244, 0.4014203, 0.6755024, -0.7901945)
 
-[node name="Tree by Marc Solà - 6Yjt8nIwLsD6" parent="." unique_id=1566181460 instance=ExtResource("2_e0ey6")]
-transform = Transform3D(0.12792966, 0, -0.37899083, 0, 0.4, 0, 0.37899083, 0, 0.12792966, 0.860566, 0.6755025, -0.036996126)
+[node name="Node" parent="Tree by Marc Solà - 6Yjt8nIwLsD3" index="0" unique_id=1425305551]
+surface_material_override/0 = SubResource("ShaderMaterial_voqou")
+
+[node name="Tree by Marc Solà - 6Yjt8nIwLsD4" parent="." unique_id=1770685617 instance=ExtResource("2_e0ey6")]
+transform = Transform3D(0.39411163, 0, -0.06838152, 0, 0.39999998, 0, 0.06838152, 0, 0.39411163, -0.265122, 0.6755024, 0.625633)
+
+[node name="Node" parent="Tree by Marc Solà - 6Yjt8nIwLsD4" index="0" unique_id=1425305551]
+surface_material_override/0 = SubResource("ShaderMaterial_voqou")
+
+[node name="Tree by Marc Solà - 6Yjt8nIwLsD5" parent="." unique_id=953246283 instance=ExtResource("2_e0ey6")]
+transform = Transform3D(0.36264506, 0, -0.16878551, 0, 0.39999995, 0, 0.16878551, 0, 0.36264506, 0.61747164, 0.6755024, 0.4141783)
+
+[node name="Node" parent="Tree by Marc Solà - 6Yjt8nIwLsD5" index="0" unique_id=1425305551]
+surface_material_override/0 = SubResource("ShaderMaterial_voqou")
+
+[node name="Tree by Marc Solà - 6Yjt8nIwLsD6" parent="." unique_id=1939272293 instance=ExtResource("2_e0ey6")]
+transform = Transform3D(0.39999843, 0, 0.0011141747, 0, 0.39999992, 0, -0.0011141747, 0, 0.39999843, 0.35545176, 0.6755024, -0.12824911)
+
+[node name="Node" parent="Tree by Marc Solà - 6Yjt8nIwLsD6" index="0" unique_id=1425305551]
+surface_material_override/0 = SubResource("ShaderMaterial_voqou")
+
+[editable path="Tree by Marc Solà - 6Yjt8nIwLsD"]
+[editable path="Tree by Marc Solà - 6Yjt8nIwLsD2"]
+[editable path="Tree by Marc Solà - 6Yjt8nIwLsD3"]
+[editable path="Tree by Marc Solà - 6Yjt8nIwLsD4"]
+[editable path="Tree by Marc Solà - 6Yjt8nIwLsD5"]
+[editable path="Tree by Marc Solà - 6Yjt8nIwLsD6"]

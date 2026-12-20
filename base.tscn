@@ -5,6 +5,7 @@
 
 [sub_resource type="SystemFont" id="SystemFont_c84w1"]
 font_names = PackedStringArray("Bauhaus 93")
+subpixel_positioning = 0
 
 [sub_resource type="SystemFont" id="SystemFont_3vi8l"]
 font_names = PackedStringArray("Bauhaus 93")
@@ -50,12 +51,13 @@ volumetric_fog_length = 10.0
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=944686639]
 
-[node name="ControlPanel" type="Panel" parent="CanvasLayer" unique_id=1538451615 node_paths=PackedStringArray("sun_light", "world_env")]
+[node name="ControlPanel" type="Panel" parent="CanvasLayer" unique_id=1538451615 node_paths=PackedStringArray("sun_light", "world_env", "centre_pivot")]
 offset_right = 374.0
 offset_bottom = 726.0
 script = ExtResource("1_3vi8l")
 sun_light = NodePath("../../DirectionalLight3D")
 world_env = NodePath("../../WorldEnvironment")
+centre_pivot = NodePath("../../CameraPivot")
 metadata/_edit_use_anchors_ = true
 
 [node name="TimeSlider" type="HSlider" parent="CanvasLayer/ControlPanel" unique_id=2133232714]
@@ -137,6 +139,34 @@ theme_override_font_sizes/font_size = 24
 text = "Bloom"
 metadata/_edit_use_anchors_ = true
 
+[node name="WindSlider" type="HSlider" parent="CanvasLayer/ControlPanel" unique_id=1336808351]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.01604278
+anchor_top = 0.37465563
+anchor_right = 0.01604278
+anchor_bottom = 0.37465563
+offset_left = 38.0
+offset_top = 290.0
+offset_right = 346.0
+offset_bottom = 306.0
+max_value = 2.5
+step = 0.05
+value = 0.5
+metadata/_edit_use_anchors_ = true
+
+[node name="Label" type="Label" parent="CanvasLayer/ControlPanel/WindSlider" unique_id=962206229]
+layout_mode = 0
+offset_left = 123.0
+offset_top = -40.0
+offset_right = 174.0
+offset_bottom = -12.0
+theme_override_fonts/font = SubResource("SystemFont_c84w1")
+theme_override_font_sizes/font_size = 24
+text = "Wind
+"
+metadata/_edit_use_anchors_ = true
+
 [node name="SeasonSelection" type="OptionButton" parent="CanvasLayer/ControlPanel" unique_id=896904899]
 layout_mode = 0
 offset_left = 95.0
@@ -165,13 +195,17 @@ theme_override_fonts/font = SubResource("SystemFont_dcsxo")
 theme_override_font_sizes/font_size = 48
 text = "Tiny Terra"
 
-[node name="MenuToggle" type="Button" parent="CanvasLayer/ControlPanel" unique_id=478028279]
-layout_mode = 0
-offset_left = 297.0
-offset_top = 2.0
-offset_right = 373.0
-offset_bottom = 77.0
+[node name="MenuToggle" type="Button" parent="CanvasLayer" unique_id=478028279]
+offset_left = -3.0
+offset_top = -7.0
+offset_right = 73.0
+offset_bottom = 68.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_disabled_color = Color(0.8745098, 0.8745098, 0.8745098, 0)
+theme_override_colors/font_outline_color = Color(0.89145625, 0.89145625, 0.8914562, 1)
+theme_override_colors/icon_normal_color = Color(0, 0, 0, 1)
+theme_override_colors/icon_focus_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
 theme_override_font_sizes/font_size = 48
 text = "="
 flat = true
@@ -195,3 +229,4 @@ shadow_blur = 1.25
 environment = SubResource("Environment_8rhti")
 
 [connection signal="item_selected" from="CanvasLayer/ControlPanel/SeasonSelection" to="CanvasLayer/ControlPanel" method="_on_season_selection_item_selected"]
+[connection signal="pressed" from="CanvasLayer/MenuToggle" to="CanvasLayer/ControlPanel" method="_on_menu_toggle_pressed"]

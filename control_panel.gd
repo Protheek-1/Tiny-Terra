@@ -1,10 +1,13 @@
 extends Panel
 @export var sun_light: DirectionalLight3D
 @export var world_env: WorldEnvironment
+@export var centre_pivot: Node3D
+@export var menu_offset: float = 0
 @onready var time_slider: HSlider = $TimeSlider
 @onready var season_selection: OptionButton = $SeasonSelection
 @onready var fog_slider: HSlider = $FogSlider
 @onready var bloom_slider: HSlider = $BloomSlider
+@onready var wind_slider: HSlider = $WindSlider
 var _hours: Array[float] = [0.0, 5.0, 6.5, 12.0, 17.5, 19.5, 24.0]
 
 var _sky_top_colors: Array[Color] = [
@@ -43,9 +46,11 @@ func _ready() -> void:
 	time_slider.value_changed.connect(_on_time_changed)
 	fog_slider.value_changed.connect(_on_fog_changed)
 	bloom_slider.value_changed.connect(_on_bloom_changed)
+	wind_slider.value_changed.connect(_on_wind_changed)
 	_on_time_changed(time_slider.value)
 	_on_fog_changed(fog_slider.value)
 	_on_bloom_changed(bloom_slider.value)
+	_on_wind_changed(wind_slider.value)
 
 func _on_time_changed(hour: float) -> void:
 	GlobalState.current_time = hour
@@ -74,6 +79,9 @@ func _on_bloom_changed(glowy: float) -> void:
 	if world_env and world_env.environment:
 		world_env.environment.glow_bloom = glowy
 
+func _on_wind_changed(value: float) -> void:
+	RenderingServer.global_shader_parameter_set("wind_strength", value)
+
 func _sample_gradient(colors: Array[Color], hour: float) -> Color:
 	for i in range(_hours.size() - 1):
 		if hour <= _hours[i + 1]:
@@ -95,3 +103,8 @@ func _on_season_selection_item_selected(index: int) -> void:
 		1: get_tree().change_scene_to_file("res://summer.tscn")
 		2: get_tree().change_scene_to_file("res://autumn.tscn")
 		3: get_tree().change_scene_to_file("res://winter.tscn")
+
+func _on_menu_toggle_pressed() -> void:
+	visible = not visible
+	if centre_pivot:
+		centre_pivot.base_h_offset = menu_offset if visible else 0.6

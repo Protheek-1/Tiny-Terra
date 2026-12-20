@@ -6,10 +6,12 @@ extends Node3D
 @export var min_zoom: float = 0.55
 @export var max_zoom: float = 1.6
 @export var zoom_speed: float = 0.1
+@onready var _cam: Camera3D = $Camera3D
 var _dragging: bool = false
 var _target_yaw: float = 0.0
 var _target_pitch: float = 0.0
 var _target_zoom: float = 1.0
+var base_h_offset: float = 0.0
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton: 
@@ -27,3 +29,5 @@ func _process(delta: float) -> void:
 	rotation.x = lerp(rotation.x, _target_pitch, smooth_speed * delta)
 	rotation.y = lerp_angle(rotation.y, _target_yaw, smooth_speed * delta)
 	scale = scale.lerp(Vector3.ONE * _target_zoom, smooth_speed * delta)
+	if _cam:
+		_cam.h_offset = base_h_offset * scale.x

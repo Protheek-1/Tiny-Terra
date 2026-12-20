@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://diivnwn5war3n" path="res://base.tscn" id="1_6tqpy"]
 [ext_resource type="PackedScene" uid="uid://ceuook3cmqjw1" path="res://Pine Tree with Snow by Quaternius - 17vQv2X5rh.glb" id="1_g3n1q"]
+[ext_resource type="Shader" uid="uid://2hiib7pbmdqq" path="res://wind_sway.gdshader" id="2_4smx6"]
 [ext_resource type="PackedScene" uid="uid://4srbq8oxgolx" path="res://Christmas Tree by Alex Safayan - fO1vTvI0QIc.glb" id="2_vm45v"]
 [ext_resource type="PackedScene" uid="uid://cy7e42f7qhehp" path="res://Snowman by Dakota_Du - WpcCKFuRPc.glb" id="3_pbgs7"]
 
@@ -85,8 +86,149 @@ shadow_mesh = SubResource("ArrayMesh_bceua")
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_g3n1q"]
 data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nv880"]
-albedo_color = Color(0.7809934, 0.8114066, 0.81267315, 1)
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_g4ovg"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.82507396, 0.81670773, 0.8207732, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_uyujk"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.28627452, 0.40784314, 0.3254902, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_btm8s"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.82507396, 0.81670773, 0.8207732, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4jvqd"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.28627452, 0.40784314, 0.3254902, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2e4c4"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.82507396, 0.81670773, 0.8207732, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_44cdb"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.28627452, 0.40784314, 0.3254902, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7a21k"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.82507396, 0.81670773, 0.8207732, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pbwqt"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.28627452, 0.40784314, 0.3254902, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pnntv"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.82507396, 0.81670773, 0.8207732, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_k0jbt"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.28627452, 0.40784314, 0.3254902, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gjovp"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.82507396, 0.81670773, 0.8207732, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_kfobt"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.28627452, 0.40784314, 0.3254902, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6c3sk"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.82507396, 0.81670773, 0.8207732, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hxlhk"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.28627452, 0.40784314, 0.3254902, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sx4w5"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.82507396, 0.81670773, 0.8207732, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_un51c"]
+render_priority = 0
+shader = ExtResource("2_4smx6")
+shader_parameter/albedo_color = Color(0.28627452, 0.40784314, 0.3254902, 1)
+shader_parameter/use_texture = false
+shader_parameter/sway_speed = 2.0
+shader_parameter/max_sway = 0.06
+shader_parameter/height_start = 0.0
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4smx6"]
 resource_name = "mat10"
@@ -187,49 +329,57 @@ shape = SubResource("ConcavePolygonShape3D_g3n1q")
 transform = Transform3D(0.35, 0, 0, 0, 0.35, 0, 0, 0, 0.35, -0.07274455, -0.13439834, 0.7134701)
 
 [node name="PineTree_Snow_4" parent="IslandRoot/Root Scene/RootNode" parent_id_path=PackedInt32Array(1728976616, 1049707548) index="0" unique_id=2026778741]
-surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+surface_material_override/1 = SubResource("ShaderMaterial_g4ovg")
+surface_material_override/2 = SubResource("ShaderMaterial_uyujk")
 
 [node name="Root Scene2" parent="IslandRoot" unique_id=481073464 instance=ExtResource("1_g3n1q")]
 transform = Transform3D(0.198017, 0, 0.28859878, 0, 0.35, 0, -0.28859878, 0, 0.198017, 0.47681177, -0.255, 0.66369116)
 
 [node name="PineTree_Snow_4" parent="IslandRoot/Root Scene2/RootNode" parent_id_path=PackedInt32Array(481073464, 1049707548) index="0" unique_id=2026778741]
-surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+surface_material_override/1 = SubResource("ShaderMaterial_btm8s")
+surface_material_override/2 = SubResource("ShaderMaterial_4jvqd")
 
 [node name="Root Scene6" parent="IslandRoot" unique_id=854862043 instance=ExtResource("1_g3n1q")]
 transform = Transform3D(0.3059819, 0, -0.16992661, 0, 0.35, 0, 0.16992661, 0, 0.3059819, 0.6405481, -0.2766264, -0.047092065)
 
 [node name="PineTree_Snow_4" parent="IslandRoot/Root Scene6/RootNode" parent_id_path=PackedInt32Array(854862043, 1049707548) index="0" unique_id=2026778741]
-surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+surface_material_override/1 = SubResource("ShaderMaterial_2e4c4")
+surface_material_override/2 = SubResource("ShaderMaterial_44cdb")
 
 [node name="Root Scene3" parent="IslandRoot" unique_id=934244706 instance=ExtResource("1_g3n1q")]
 transform = Transform3D(0.3491526, 0, 0.02434051, 0, 0.35, 0, -0.02434051, 0, 0.3491526, -0.012377024, -0.2000789, -0.7543122)
 
 [node name="PineTree_Snow_4" parent="IslandRoot/Root Scene3/RootNode" parent_id_path=PackedInt32Array(934244706, 1049707548) index="0" unique_id=2026778741]
-surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+surface_material_override/1 = SubResource("ShaderMaterial_7a21k")
+surface_material_override/2 = SubResource("ShaderMaterial_pbwqt")
 
 [node name="Root Scene4" parent="IslandRoot" unique_id=612030305 instance=ExtResource("1_g3n1q")]
 transform = Transform3D(0.3491526, 0, 0.02434051, 0, 0.35, 0, -0.02434051, 0, 0.3491526, -0.7654743, -0.33461314, -0.091359735)
 
 [node name="PineTree_Snow_4" parent="IslandRoot/Root Scene4/RootNode" parent_id_path=PackedInt32Array(612030305, 1049707548) index="0" unique_id=2026778741]
-surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+surface_material_override/1 = SubResource("ShaderMaterial_pnntv")
+surface_material_override/2 = SubResource("ShaderMaterial_k0jbt")
 
 [node name="Root Scene5" parent="IslandRoot" unique_id=1682807530 instance=ExtResource("1_g3n1q")]
 transform = Transform3D(-0.13114557, 0, -0.32450092, 0, 0.35, 0, 0.32450092, 0, -0.13114557, -0.44893035, -0.2769528, -0.49802077)
 
 [node name="PineTree_Snow_4" parent="IslandRoot/Root Scene5/RootNode" parent_id_path=PackedInt32Array(1682807530, 1049707548) index="0" unique_id=2026778741]
-surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+surface_material_override/1 = SubResource("ShaderMaterial_gjovp")
+surface_material_override/2 = SubResource("ShaderMaterial_kfobt")
 
 [node name="Root Scene7" parent="IslandRoot" unique_id=1553075445 instance=ExtResource("1_g3n1q")]
 transform = Transform3D(-0.13114557, 0, -0.32450092, 0, 0.35, 0, 0.32450092, 0, -0.13114557, -0.6905712, -0.27695292, 0.39808154)
 
 [node name="PineTree_Snow_4" parent="IslandRoot/Root Scene7/RootNode" parent_id_path=PackedInt32Array(1553075445, 1049707548) index="0" unique_id=2026778741]
-surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+surface_material_override/1 = SubResource("ShaderMaterial_6c3sk")
+surface_material_override/2 = SubResource("ShaderMaterial_hxlhk")
 
 [node name="Root Scene8" parent="IslandRoot" unique_id=794396419 instance=ExtResource("1_g3n1q")]
 transform = Transform3D(-0.13114557, 0, -0.32450092, 0, 0.35, 0, 0.32450092, 0, -0.13114557, 0.50966275, -0.27695292, -0.61979103)
 
 [node name="PineTree_Snow_4" parent="IslandRoot/Root Scene8/RootNode" parent_id_path=PackedInt32Array(794396419, 1049707548) index="0" unique_id=2026778741]
-surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+surface_material_override/1 = SubResource("ShaderMaterial_sx4w5")
+surface_material_override/2 = SubResource("ShaderMaterial_un51c")
 
 [node name="Christmas Tree by Alex Safayan - fO1vTvI0QIc" parent="IslandRoot" unique_id=1967822472 instance=ExtResource("2_vm45v")]
 transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0.077795744, 0.4205389, -0.17958616)
