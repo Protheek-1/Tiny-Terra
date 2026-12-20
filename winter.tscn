@@ -142,6 +142,12 @@ transform = Transform3D(-0.13114557, 0, -0.32450092, 0, 0.35, 0, 0.32450092, 0, 
 [node name="PineTree_Snow_4" parent="IslandRoot/Root Scene5/RootNode" parent_id_path=PackedInt32Array(1682807530, 1049707548) index="0" unique_id=2026778741]
 surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
 
+[node name="Root Scene7" parent="IslandRoot" unique_id=1553075445 instance=ExtResource("1_g3n1q")]
+transform = Transform3D(-0.13114557, 0, -0.32450092, 0, 0.35, 0, 0.32450092, 0, -0.13114557, -0.6905712, -0.27695292, 0.39808154)
+
+[node name="PineTree_Snow_4" parent="IslandRoot/Root Scene7/RootNode" parent_id_path=PackedInt32Array(1553075445, 1049707548) index="0" unique_id=2026778741]
+surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+
 [node name="Base" parent="." unique_id=1124491193 instance=ExtResource("1_6tqpy")]
 
 [editable path="IslandRoot/Root Scene"]
@@ -150,3 +156,4 @@ surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
 [editable path="IslandRoot/Root Scene3"]
 [editable path="IslandRoot/Root Scene4"]
 [editable path="IslandRoot/Root Scene5"]
+[editable path="IslandRoot/Root Scene7"]

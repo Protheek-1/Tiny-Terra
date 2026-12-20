@@ -200,6 +200,24 @@ transform = Transform3D(0.19840685, 0, 0.025193483, 0, 0.19999996, 0, -0.0251934
 [node name="PineTree_Autumn_3" parent="IslandRoot/Root Scene7/RootNode" parent_id_path=PackedInt32Array(560609259, 1344847281) index="0" unique_id=730828726]
 surface_material_override/2 = SubResource("StandardMaterial3D_boyml")
 
+[node name="Root Scene8" parent="IslandRoot" unique_id=762962158 instance=ExtResource("1_nv880")]
+transform = Transform3D(0.19840685, 0, 0.025193483, 0, 0.19999996, 0, -0.025193483, 0, 0.19840685, 0.47260037, 0.1494663, 0.68078345)
+
+[node name="PineTree_Autumn_3" parent="IslandRoot/Root Scene8/RootNode" parent_id_path=PackedInt32Array(762962158, 1344847281) index="0" unique_id=730828726]
+surface_material_override/2 = SubResource("StandardMaterial3D_boyml")
+
+[node name="Root Scene9" parent="IslandRoot" unique_id=2019984272 instance=ExtResource("1_nv880")]
+transform = Transform3D(0.19840685, 0, 0.025193483, 0, 0.19999996, 0, -0.025193483, 0, 0.19840685, 0.887566, 0.1494663, -0.21999997)
+
+[node name="PineTree_Autumn_3" parent="IslandRoot/Root Scene9/RootNode" parent_id_path=PackedInt32Array(2019984272, 1344847281) index="0" unique_id=730828726]
+surface_material_override/2 = SubResource("StandardMaterial3D_boyml")
+
+[node name="Root Scene10" parent="IslandRoot" unique_id=629932284 instance=ExtResource("1_nv880")]
+transform = Transform3D(0.19840685, 0, 0.025193483, 0, 0.19999996, 0, -0.025193483, 0, 0.19840685, -0.5114733, 0.1494663, -0.76987153)
+
+[node name="PineTree_Autumn_3" parent="IslandRoot/Root Scene10/RootNode" parent_id_path=PackedInt32Array(629932284, 1344847281) index="0" unique_id=730828726]
+surface_material_override/2 = SubResource("StandardMaterial3D_boyml")
+
 [node name="GrassGenerator" type="MultiMeshInstance3D" parent="IslandRoot" unique_id=46256781]
 cast_shadow = 0
 multimesh = SubResource("MultiMesh_nv880")
@@ -221,3 +239,6 @@ mesh = SubResource("CylinderMesh_nv880")
 [editable path="IslandRoot/Root Scene5"]
 [editable path="IslandRoot/Root Scene6"]
 [editable path="IslandRoot/Root Scene7"]
+[editable path="IslandRoot/Root Scene8"]
+[editable path="IslandRoot/Root Scene9"]
+[editable path="IslandRoot/Root Scene10"]

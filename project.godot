@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Tiny Terra"
-run/main_scene="uid://c0mq8um0aekvr"
+run/main_scene="uid://1xb4o0pd8y6y"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 

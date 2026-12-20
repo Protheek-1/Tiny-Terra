@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://c0mq8um0aekvr"]
 
 [ext_resource type="PackedScene" uid="uid://diivnwn5war3n" path="res://base.tscn" id="1_ns0mp"]
+[ext_resource type="PackedScene" uid="uid://vdgagbb6yeae" path="res://Flower by Zoe XR - 9dubDMkAcZ5.glb" id="1_w10m1"]
 [ext_resource type="PackedScene" uid="uid://b65lrebftxfm2" path="res://Tree by Marc Solà - 6Yjt8nIwLsD.glb" id="2_e0ey6"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qbjac"]
@@ -168,6 +169,42 @@ mesh = SubResource("ArrayMesh_w10m1")
 transform = Transform3D(0.9394026, 0, -0.3428161, 0, 1, 0, 0.3428161, 0, 0.9394026, 0, 0.17889524, 0)
 mesh = SubResource("CylinderMesh_g3n1q")
 
+[node name="Flower by Zoe XR - 9dubDMkAcZ5" parent="IslandRoot" unique_id=1661830378 instance=ExtResource("1_w10m1")]
+transform = Transform3D(0.06, 0, 0, 0, 0.06, 0, 0, 0, 0.06, -0.068525106, 0.20189944, -0.55890226)
+
+[node name="Flower by Zoe XR - 9dubDMkAcZ6" parent="IslandRoot" unique_id=1678688495 instance=ExtResource("1_w10m1")]
+transform = Transform3D(0.04426597, 0, 0.04050338, 0, 0.06, 0, -0.04050338, 0, 0.04426597, -0.5745406, 0.2150586, -0.55890226)
+
+[node name="Flower by Zoe XR - 9dubDMkAcZ7" parent="IslandRoot" unique_id=2138511795 instance=ExtResource("1_w10m1")]
+transform = Transform3D(0.04426597, 0, 0.04050338, 0, 0.06, 0, -0.04050338, 0, 0.04426597, 0.56643856, 0.2150586, 0.16729385)
+
+[node name="Flower by Zoe XR - 9dubDMkAcZ8" parent="IslandRoot" unique_id=2060133995 instance=ExtResource("1_w10m1")]
+transform = Transform3D(0.05956521, 0, 0.007210139, 0, 0.06, 0, -0.007210139, 0, 0.05956521, 0.040413022, 0.2150586, -0.938963)
+
+[node name="Flower by Zoe XR - 9dubDMkAcZ9" parent="IslandRoot" unique_id=1595459986 instance=ExtResource("1_w10m1")]
+transform = Transform3D(0.05956521, 0, 0.007210139, 0, 0.06, 0, -0.007210139, 0, 0.05956521, -0.5533431, 0.2150586, 0.27575535)
+
+[node name="Flower by Zoe XR - 9dubDMkAcZ10" parent="IslandRoot" unique_id=1176533543 instance=ExtResource("1_w10m1")]
+transform = Transform3D(0.049088623, 0, 0.03450083, 0, 0.06, 0, -0.03450083, 0, 0.049088623, 0.4778728, 0.2150586, -0.36755782)
+
+[node name="Flower by Zoe XR - 9dubDMkAcZ11" parent="IslandRoot" unique_id=5056332 instance=ExtResource("1_w10m1")]
+transform = Transform3D(0.049088623, 0, 0.03450083, 0, 0.06, 0, -0.03450083, 0, 0.049088623, 0.17093644, 0.2150586, 0.7962417)
+
+[node name="Flower by Zoe XR - 9dubDMkAcZ12" parent="IslandRoot" unique_id=593643812 instance=ExtResource("1_w10m1")]
+transform = Transform3D(0.057853855, 0, -0.015903821, 0, 0.059999995, 0, 0.015903821, 0, 0.057853855, -0.41385582, 0.2150586, -0.8234046)
+
+[node name="Flower by Zoe XR - 9dubDMkAcZ13" parent="IslandRoot" unique_id=389459120 instance=ExtResource("1_w10m1")]
+transform = Transform3D(0.018622827, 0, 0.05703674, 0, 0.059999995, 0, -0.05703674, 0, 0.018622827, -0.62126386, 0.2150586, 0.60432273)
+
+[node name="Flower by Zoe XR - 9dubDMkAcZ14" parent="IslandRoot" unique_id=1040442894 instance=ExtResource("1_w10m1")]
+transform = Transform3D(-0.025247037, 0, 0.054429647, 0, 0.059999995, 0, -0.054429647, 0, -0.025247037, -0.1784792, 0.2150586, 0.7274672)
+
+[node name="Flower by Zoe XR - 9dubDMkAcZ15" parent="IslandRoot" unique_id=241238252 instance=ExtResource("1_w10m1")]
+transform = Transform3D(-0.025247037, 0, 0.054429647, 0, 0.059999995, 0, -0.054429647, 0, -0.025247037, -0.11894032, 0.2150586, 0.1033352)
+
+[node name="Flower by Zoe XR - 9dubDMkAcZ16" parent="IslandRoot" unique_id=729880883 instance=ExtResource("1_w10m1")]
+transform = Transform3D(-0.025247037, 0, 0.054429647, 0, 0.059999995, 0, -0.054429647, 0, -0.025247037, -0.9045812, 0.2150586, -0.16481099)
+
 [node name="Base" parent="." unique_id=1124491193 instance=ExtResource("1_ns0mp")]
 
 [node name="Tree by Marc Solà - 6Yjt8nIwLsD" parent="." unique_id=1572017711 instance=ExtResource("2_e0ey6")]
@@ -177,10 +214,13 @@ transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, -0.75698406, 0.6755024,
 transform = Transform3D(0.4, 0, 0, 0, 0.4, 0, 0, 0, 0.4, -0.31384498, 0.6755024, -0.41410637)
 
 [node name="Tree by Marc Solà - 6Yjt8nIwLsD3" parent="." unique_id=493429190 instance=ExtResource("2_e0ey6")]
-transform = Transform3D(0.1791059, 0, -0.3576606, 0, 0.4, 0, 0.3576606, 0, 0.1791059, 0.3034261, 0.6755024, -0.27360225)
+transform = Transform3D(0.1791059, 0, -0.3576606, 0, 0.4, 0, 0.3576606, 0, 0.1791059, 0.33557394, 0.6755024, -0.6018603)
 
 [node name="Tree by Marc Solà - 6Yjt8nIwLsD4" parent="." unique_id=934030635 instance=ExtResource("2_e0ey6")]
 transform = Transform3D(0.1791059, 0, -0.3576606, 0, 0.4, 0, 0.3576606, 0, 0.1791059, 0.44545454, 0.6755024, 0.47543526)
 
 [node name="Tree by Marc Solà - 6Yjt8nIwLsD5" parent="." unique_id=1565953290 instance=ExtResource("2_e0ey6")]
 transform = Transform3D(0.3718673, 0, -0.14735922, 0, 0.4, 0, 0.14735922, 0, 0.3718673, -0.2232753, 0.6755024, 0.5496849)
+
+[node name="Tree by Marc Solà - 6Yjt8nIwLsD6" parent="." unique_id=1566181460 instance=ExtResource("2_e0ey6")]
+transform = Transform3D(0.12792966, 0, -0.37899083, 0, 0.4, 0, 0.37899083, 0, 0.12792966, 0.860566, 0.6755025, -0.036996126)
