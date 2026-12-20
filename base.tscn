@@ -15,6 +15,9 @@ subpixel_positioning = 0
 font_names = PackedStringArray("Bauhaus 93")
 subpixel_positioning = 0
 
+[sub_resource type="SystemFont" id="SystemFont_dlkih"]
+font_names = PackedStringArray("Bauhaus 93")
+
 [sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_ohhpf"]
 dof_blur_far_distance = 7.0
 dof_blur_near_distance = 3.0
@@ -194,6 +197,15 @@ offset_bottom = 114.0
 theme_override_fonts/font = SubResource("SystemFont_dcsxo")
 theme_override_font_sizes/font_size = 48
 text = "Tiny Terra"
+
+[node name="Label" type="Label" parent="CanvasLayer/ControlPanel" unique_id=1838846992]
+layout_mode = 0
+offset_left = 115.0
+offset_top = 647.0
+offset_right = 271.0
+offset_bottom = 670.0
+theme_override_fonts/font = SubResource("SystemFont_dlkih")
+text = "heya, how ya doing?"
 
 [node name="MenuToggle" type="Button" parent="CanvasLayer" unique_id=478028279]
 offset_left = -3.0
