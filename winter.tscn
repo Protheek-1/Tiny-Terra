@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cw8ucavas3pi"]
 
 [ext_resource type="PackedScene" uid="uid://diivnwn5war3n" path="res://base.tscn" id="1_6tqpy"]
+[ext_resource type="PackedScene" uid="uid://ceuook3cmqjw1" path="res://Pine Tree with Snow by Quaternius - 17vQv2X5rh.glb" id="1_g3n1q"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_ypmp5"]
 size = Vector3(1.5585938, 0.36889648, 1.5950928)
@@ -13,6 +14,9 @@ data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0
 
 [sub_resource type="BoxMesh" id="BoxMesh_pbgs7"]
 size = Vector3(0.12866211, 0.09118652, 0.13195801)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nv880"]
+albedo_color = Color(0.7809934, 0.8114066, 0.81267315, 1)
 
 [node name="Winter" type="Node3D" unique_id=1277161924]
 
@@ -32,4 +36,47 @@ shape = SubResource("ConcavePolygonShape3D_g3n1q")
 transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0.25213665, 0)
 mesh = SubResource("BoxMesh_pbgs7")
 
+[node name="Root Scene" parent="IslandRoot" unique_id=1728976616 instance=ExtResource("1_g3n1q")]
+transform = Transform3D(0.35, 0, 0, 0, 0.35, 0, 0, 0, 0.35, -0.07274455, -0.13439834, 0.7134701)
+
+[node name="PineTree_Snow_4" parent="IslandRoot/Root Scene/RootNode" parent_id_path=PackedInt32Array(1728976616, 1049707548) index="0" unique_id=2026778741]
+surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+
+[node name="Root Scene2" parent="IslandRoot" unique_id=481073464 instance=ExtResource("1_g3n1q")]
+transform = Transform3D(0.198017, 0, 0.28859878, 0, 0.35, 0, -0.28859878, 0, 0.198017, 0.93309516, -0.25514174, 0.025446773)
+
+[node name="PineTree_Snow_4" parent="IslandRoot/Root Scene2/RootNode" parent_id_path=PackedInt32Array(481073464, 1049707548) index="0" unique_id=2026778741]
+surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+
+[node name="Root Scene6" parent="IslandRoot" unique_id=854862043 instance=ExtResource("1_g3n1q")]
+transform = Transform3D(0.3059819, 0, -0.16992661, 0, 0.35, 0, 0.16992661, 0, 0.3059819, 0.32955134, -0.2766264, -0.05422932)
+
+[node name="PineTree_Snow_4" parent="IslandRoot/Root Scene6/RootNode" parent_id_path=PackedInt32Array(854862043, 1049707548) index="0" unique_id=2026778741]
+surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+
+[node name="Root Scene3" parent="IslandRoot" unique_id=934244706 instance=ExtResource("1_g3n1q")]
+transform = Transform3D(0.3491526, 0, 0.02434051, 0, 0.35, 0, -0.02434051, 0, 0.3491526, -0.012377024, -0.2000789, -0.7543122)
+
+[node name="PineTree_Snow_4" parent="IslandRoot/Root Scene3/RootNode" parent_id_path=PackedInt32Array(934244706, 1049707548) index="0" unique_id=2026778741]
+surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+
+[node name="Root Scene4" parent="IslandRoot" unique_id=612030305 instance=ExtResource("1_g3n1q")]
+transform = Transform3D(0.3491526, 0, 0.02434051, 0, 0.35, 0, -0.02434051, 0, 0.3491526, -0.7654743, -0.33461314, -0.091359735)
+
+[node name="PineTree_Snow_4" parent="IslandRoot/Root Scene4/RootNode" parent_id_path=PackedInt32Array(612030305, 1049707548) index="0" unique_id=2026778741]
+surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+
+[node name="Root Scene5" parent="IslandRoot" unique_id=1682807530 instance=ExtResource("1_g3n1q")]
+transform = Transform3D(-0.13114557, 0, -0.32450092, 0, 0.35, 0, 0.32450092, 0, -0.13114557, -0.3597939, -0.2769528, -0.47741067)
+
+[node name="PineTree_Snow_4" parent="IslandRoot/Root Scene5/RootNode" parent_id_path=PackedInt32Array(1682807530, 1049707548) index="0" unique_id=2026778741]
+surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+
 [node name="Base" parent="." unique_id=1124491193 instance=ExtResource("1_6tqpy")]
+
+[editable path="IslandRoot/Root Scene"]
+[editable path="IslandRoot/Root Scene2"]
+[editable path="IslandRoot/Root Scene6"]
+[editable path="IslandRoot/Root Scene3"]
+[editable path="IslandRoot/Root Scene4"]
+[editable path="IslandRoot/Root Scene5"]
