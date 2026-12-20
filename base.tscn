@@ -3,6 +3,12 @@
 [ext_resource type="Script" uid="uid://7a7ms48yn8bf" path="res://control_panel.gd" id="1_3vi8l"]
 [ext_resource type="Script" uid="uid://bc2hl4d7cmb8k" path="res://camera_pivot.gd" id="2_8rhti"]
 
+[sub_resource type="SystemFont" id="SystemFont_3vi8l"]
+font_names = PackedStringArray("Bauhaus 93")
+
+[sub_resource type="SystemFont" id="SystemFont_dcsxo"]
+font_names = PackedStringArray("Bauhaus 93")
+
 [sub_resource type="CameraAttributesPractical" id="CameraAttributesPractical_ohhpf"]
 dof_blur_far_distance = 7.0
 dof_blur_near_distance = 3.0
@@ -54,9 +60,9 @@ anchor_top = 0.13636364
 anchor_right = 0.013368984
 anchor_bottom = 0.13636364
 offset_left = 38.0
-offset_top = 166.0
+offset_top = 290.0
 offset_right = 346.0
-offset_bottom = 182.0
+offset_bottom = 306.0
 min_value = 4.0
 max_value = 20.0
 step = 0.05
@@ -65,10 +71,11 @@ metadata/_edit_use_anchors_ = true
 
 [node name="SeasonSelection" type="OptionButton" parent="CanvasLayer/ControlPanel" unique_id=896904899]
 layout_mode = 0
-offset_left = 89.0
-offset_top = 129.0
-offset_right = 285.0
-offset_bottom = 193.0
+offset_left = 98.0
+offset_top = 228.0
+offset_right = 294.0
+offset_bottom = 292.0
+theme_override_fonts/font = SubResource("SystemFont_3vi8l")
 theme_override_font_sizes/font_size = 24
 item_count = 4
 popup/item_0/text = "Spring"
@@ -79,6 +86,16 @@ popup/item_2/text = "Autumn"
 popup/item_2/id = 2
 popup/item_3/text = "Winter"
 popup/item_3/id = 3
+
+[node name="Label" type="Label" parent="CanvasLayer/ControlPanel" unique_id=1740849489]
+layout_mode = 0
+offset_left = 85.0
+offset_top = 81.0
+offset_right = 319.0
+offset_bottom = 148.0
+theme_override_fonts/font = SubResource("SystemFont_dcsxo")
+theme_override_font_sizes/font_size = 48
+text = "Tiny Terra"
 
 [node name="CameraPivot" type="Node3D" parent="." unique_id=641260992]
 script = ExtResource("2_8rhti")

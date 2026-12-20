@@ -162,6 +162,14 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_0duyx")
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c84w1"]
+albedo_color = Color(0.9497693, 0.9651043, 0.96509176, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_dcsxo"]
+material = SubResource("StandardMaterial3D_c84w1")
+radius = 0.1
+height = 0.2
+
 [node name="Winter" type="Node3D" unique_id=1277161924]
 
 [node name="IslandRoot" type="Node3D" parent="." unique_id=1424356433]
@@ -231,6 +239,34 @@ mesh = SubResource("ArrayMesh_g4ovg")
 
 [node name="group558281359" parent="IslandRoot/Christmas Tree by Alex Safayan - fO1vTvI0QIc" index="17" unique_id=44348670]
 mesh = SubResource("ArrayMesh_btm8s")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="IslandRoot" unique_id=1047614909]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.38646138, 0.12288478, -0.13096741)
+mesh = SubResource("CapsuleMesh_dcsxo")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="IslandRoot" unique_id=1328434533]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5411695, 0.12288478, 0.26112407)
+mesh = SubResource("CapsuleMesh_dcsxo")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="IslandRoot" unique_id=67105656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.21283281, 0.12288478, -0.53899753)
+mesh = SubResource("CapsuleMesh_dcsxo")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="IslandRoot" unique_id=220213722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4565916, 0.12288478, 0.72653353)
+mesh = SubResource("CapsuleMesh_dcsxo")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="IslandRoot" unique_id=1828731028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.075760245, 0.12288478, 0.41094768)
+mesh = SubResource("CapsuleMesh_dcsxo")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="IslandRoot" unique_id=1104123291]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.80893934, 0.12288478, -0.3413579)
+mesh = SubResource("CapsuleMesh_dcsxo")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="IslandRoot" unique_id=1388729455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.453, 0.123, -0.688)
+mesh = SubResource("CapsuleMesh_dcsxo")
 
 [node name="Base" parent="." unique_id=1124491193 instance=ExtResource("1_6tqpy")]
 
