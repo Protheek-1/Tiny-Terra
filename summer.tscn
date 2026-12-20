@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://diivnwn5war3n" path="res://base.tscn" id="1_ns0mp"]
 [ext_resource type="PackedScene" uid="uid://vdgagbb6yeae" path="res://Flower by Zoe XR - 9dubDMkAcZ5.glb" id="1_w10m1"]
 [ext_resource type="PackedScene" uid="uid://b65lrebftxfm2" path="res://Tree by Marc Solà - 6Yjt8nIwLsD.glb" id="2_e0ey6"]
+[ext_resource type="PackedScene" uid="uid://carh4m3522ipn" path="res://Desert marigold by Poly by Google - dYQFgjU5Eqx.glb" id="2_t8hod"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qbjac"]
 resource_name = "dirt"
@@ -86,9 +87,6 @@ shadow_mesh = SubResource("ArrayMesh_bceua")
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_ig7tw"]
 data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
 
-[sub_resource type="BoxMesh" id="BoxMesh_dcsxo"]
-size = Vector3(0.12866211, 0.09118652, 0.13195801)
-
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0xirx"]
 resource_name = "foliage"
 albedo_color = Color(0.46414202, 0.8344243, 0.50308985, 1)
@@ -153,10 +151,6 @@ mesh = SubResource("ArrayMesh_t8hod")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="IslandRoot/IslandBase/StaticBody3D" unique_id=645308497]
 shape = SubResource("ConcavePolygonShape3D_ig7tw")
 
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="IslandRoot" unique_id=1148226592]
-transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0.25213665, 0)
-mesh = SubResource("BoxMesh_dcsxo")
-
 [node name="GrassGenerator" type="MultiMeshInstance3D" parent="IslandRoot" unique_id=1936137297]
 cast_shadow = 0
 multimesh = SubResource("MultiMesh_e0ey6")
@@ -204,6 +198,36 @@ transform = Transform3D(-0.025247037, 0, 0.054429647, 0, 0.059999995, 0, -0.0544
 
 [node name="Flower by Zoe XR - 9dubDMkAcZ16" parent="IslandRoot" unique_id=729880883 instance=ExtResource("1_w10m1")]
 transform = Transform3D(-0.025247037, 0, 0.054429647, 0, 0.059999995, 0, -0.054429647, 0, -0.025247037, -0.9045812, 0.2150586, -0.16481099)
+
+[node name="Desert marigold by Poly by Google - dYQFgjU5Eqx" parent="IslandRoot" unique_id=480829378 instance=ExtResource("2_t8hod")]
+transform = Transform3D(0.03, 0, 0, 0, 0.03, 0, 0, 0, 0.03, 0.3235933, 0.19135001, 0.70151633)
+
+[node name="Desert marigold by Poly by Google - dYQFgjU5Eqx2" parent="IslandRoot" unique_id=522651451 instance=ExtResource("2_t8hod")]
+transform = Transform3D(0.019436454, 0, -0.022852225, 0, 0.03, 0, 0.022852225, 0, 0.019436454, 0.2847251, 0.19135001, -0.1117214)
+
+[node name="Desert marigold by Poly by Google - dYQFgjU5Eqx3" parent="IslandRoot" unique_id=753158461 instance=ExtResource("2_t8hod")]
+transform = Transform3D(0.029964779, 0, -0.0014532758, 0, 0.029999997, 0, 0.0014532758, 0, 0.029964779, -0.78563917, 0.19135001, -0.35688865)
+
+[node name="Desert marigold by Poly by Google - dYQFgjU5Eqx4" parent="IslandRoot" unique_id=1846701990 instance=ExtResource("2_t8hod")]
+transform = Transform3D(-0.023828652, 0, -0.018226225, 0, 0.030000001, 0, 0.018226225, 0, -0.023828652, -0.12488365, 0.19135001, -0.6917512)
+
+[node name="Desert marigold by Poly by Google - dYQFgjU5Eqx5" parent="IslandRoot" unique_id=1269611395 instance=ExtResource("2_t8hod")]
+transform = Transform3D(0.009918155, 0, -0.028313074, 0, 0.030000005, 0, 0.028313074, 0, 0.009918155, -0.55243146, 0.19135001, 0.4204709)
+
+[node name="Desert marigold by Poly by Google - dYQFgjU5Eqx6" parent="IslandRoot" unique_id=150003845 instance=ExtResource("2_t8hod")]
+transform = Transform3D(0.009918155, 0, -0.028313074, 0, 0.030000005, 0, 0.028313074, 0, 0.009918155, 0.706293, 0.19135001, -0.6588629)
+
+[node name="Desert marigold by Poly by Google - dYQFgjU5Eqx7" parent="IslandRoot" unique_id=102903029 instance=ExtResource("2_t8hod")]
+transform = Transform3D(-0.019239396, 0, -0.023018375, 0, 0.030000005, 0, 0.023018375, 0, -0.019239396, 0.6375264, 0.19135001, 0.2919076)
+
+[node name="Desert marigold by Poly by Google - dYQFgjU5Eqx8" parent="IslandRoot" unique_id=771963391 instance=ExtResource("2_t8hod")]
+transform = Transform3D(0.026201002, 0, 0.0146118915, 0, 0.030000009, 0, -0.0146118915, 0, 0.026201002, -0.4358276, 0.19135001, -0.0040870607)
+
+[node name="Desert marigold by Poly by Google - dYQFgjU5Eqx9" parent="IslandRoot" unique_id=980201563 instance=ExtResource("2_t8hod")]
+transform = Transform3D(0.017965838, 0, 0.024025586, 0, 0.030000009, 0, -0.024025586, 0, 0.017965838, -0.31925994, 0.19135001, 0.8472009)
+
+[node name="Desert marigold by Poly by Google - dYQFgjU5Eqx10" parent="IslandRoot" unique_id=1469353403 instance=ExtResource("2_t8hod")]
+transform = Transform3D(0.017965838, 0, 0.024025586, 0, 0.030000009, 0, -0.024025586, 0, 0.017965838, -0.0019360185, 0.19135001, 0.3710519)
 
 [node name="Base" parent="." unique_id=1124491193 instance=ExtResource("1_ns0mp")]
 

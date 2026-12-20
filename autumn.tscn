@@ -85,9 +85,6 @@ shadow_mesh = SubResource("ArrayMesh_bceua")
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_nv880"]
 data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
 
-[sub_resource type="BoxMesh" id="BoxMesh_7hgu1"]
-size = Vector3(0.12866211, 0.09118652, 0.13195801)
-
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_boyml"]
 albedo_color = Color(0.7157596, 0.56138515, 0.3213164, 1)
 
@@ -155,10 +152,6 @@ mesh = SubResource("ArrayMesh_6ev66")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="IslandRoot/IslandBase/StaticBody3D" unique_id=480307216]
 shape = SubResource("ConcavePolygonShape3D_nv880")
 
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="IslandRoot" unique_id=395316249]
-transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0.25213665, 0)
-mesh = SubResource("BoxMesh_7hgu1")
-
 [node name="Root Scene" parent="IslandRoot" unique_id=1861579607 instance=ExtResource("1_nv880")]
 transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0.017437994, 0.17829666, 0.81058025)
 
@@ -224,6 +217,7 @@ cast_shadow = 0
 multimesh = SubResource("MultiMesh_nv880")
 
 [node name="GrassMesh" type="MeshInstance3D" parent="IslandRoot" unique_id=627597854]
+transform = Transform3D(1, 6.8061404e-08, -1.344286e-07, -6.8061404e-08, 1, 8.869929e-08, 1.344286e-07, -8.869929e-08, 1, 0, 0, 0)
 cast_shadow = 0
 mesh = SubResource("ArrayMesh_7hgu1")
 

@@ -86,9 +86,6 @@ shadow_mesh = SubResource("ArrayMesh_bceua")
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_boyml"]
 data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
 
-[sub_resource type="BoxMesh" id="BoxMesh_hpppm"]
-size = Vector3(0.12866211, 0.09118652, 0.13195801)
-
 [sub_resource type="MultiMesh" id="MultiMesh_xjfja"]
 transform_format = 1
 instance_count = 1600
@@ -119,10 +116,6 @@ mesh = SubResource("ArrayMesh_gvkgp")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="IslandRoot/IslandBase/StaticBody3D" unique_id=1364931292]
 shape = SubResource("ConcavePolygonShape3D_boyml")
-
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="IslandRoot" unique_id=692262963]
-transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0.25213665, 0)
-mesh = SubResource("BoxMesh_hpppm")
 
 [node name="Tree by konta johanna - bk19zLgwVAW" parent="IslandRoot" unique_id=1461081114 instance=ExtResource("1_boyml")]
 transform = Transform3D(0.005, 0, 0, 0, 0.005, 0, 0, 0, 0.005, -0.037960112, 0.12398863, 0.7771246)

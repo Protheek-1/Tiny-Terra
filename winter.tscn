@@ -2,6 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://diivnwn5war3n" path="res://base.tscn" id="1_6tqpy"]
 [ext_resource type="PackedScene" uid="uid://ceuook3cmqjw1" path="res://Pine Tree with Snow by Quaternius - 17vQv2X5rh.glb" id="1_g3n1q"]
+[ext_resource type="PackedScene" uid="uid://4srbq8oxgolx" path="res://Christmas Tree by Alex Safayan - fO1vTvI0QIc.glb" id="2_vm45v"]
+[ext_resource type="PackedScene" uid="uid://cy7e42f7qhehp" path="res://Snowman by Dakota_Du - WpcCKFuRPc.glb" id="3_pbgs7"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qbjac"]
 resource_name = "dirt"
@@ -83,11 +85,82 @@ shadow_mesh = SubResource("ArrayMesh_bceua")
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_g3n1q"]
 data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
 
-[sub_resource type="BoxMesh" id="BoxMesh_pbgs7"]
-size = Vector3(0.12866211, 0.09118652, 0.13195801)
-
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nv880"]
 albedo_color = Color(0.7809934, 0.8114066, 0.81267315, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4smx6"]
+resource_name = "mat10"
+albedo_color = Color(0.23112968, 0.5455349, 0.24564019, 1)
+emission_enabled = true
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_d7ypa"]
+_surfaces = [{
+"aabb": AABB(-0.2445295, 0.09162879, -0.2654998, 0.5074389, 0.5303973, 0.5237086),
+"format": 34896613377,
+"index_count": 144,
+"index_data": PackedByteArray("AAABAAIAAQADAAIABAACAAMAAwABAAUABgAEAAMABQAGAAMAAgAEAAcAAAACAAcACAAFAAEAAAAIAAEABQAIAAkACgAFAAkABgAFAAoACQAIAAsACwAKAAkAAAAMAAgACwAIAAwADQAGAAoACgALAA0ADgALAAwAAAAOAAwADQALAA8ACwAOAA8AEAAPAA4AAAAQAA4AEQANAA8ADwAQABEAAAASABAAEgARABAAAAATABIADQARABQAFAAGAA0AEQASABUAFAARABUAEwAVABIABgAUABYAFgAEAAYAFwAUABUAFAAXABYAFQATABcABAAWABgAFgAXABgAGAAHAAQAGQAXABMAFwAZABgABwAYABkAAAAZABMAAAAHABkA"),
+"name": "mat10",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 26,
+"vertex_data": PackedByteArray("jHv//4WGAAAmPdU8Le0AAP4FBRDvsgAAZgmQCZ6xAACfA2g0+mMAAPQ+XzYX6gAAhkL3RfuYAAAAAM469GIAAEeLSA7//wAAuYrgB2T8AABAhxJFuMAAADPQzzHP3AAA+9IfOH7fAABww+5BsY0AAP//MAgKnQAA+fv3AV+cAAD/+fkyD00AADL2zyy7TgAA2MIpBtESAAC3dLc0AAAAAOej4kBrRgAAo8AAAEIWAAA7VGFDZU0AAN90fy71AwAAuCqyBGMjAABWKAALWSAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_g4ovg"]
+resource_name = "Christmas Tree by Alex Safayan - fO1vTvI0QIc_mesh615263083"
+_surfaces = [{
+"aabb": AABB(-0.2445295, 0.09162879, -0.2654998, 0.5074389, 0.5303973, 0.5237086),
+"attribute_data": PackedByteArray("F7Qd3YGmUOKZsMjjf8JG54rDOefNwivlHaaN3HelPuPPsA/imS7Y42BFMujSUWLn5y0H5CNRkOccUVLl7xDF9jIyGfnFOmH3YhHY9T07ava8NHX09v9h7SPdp+uQ1pvt///F7JfW++xZ373u//1o5dbba+aV2pHo4fwN5XjZNuiO5SnpscNf5RC4XORjt4Hk4FtP4WdQDOCCUDvgl1Ei4DRHYeGgR43h8B/N5SATn+YRFLbmBBSX5vsTvOgLFcfo5Rgw7Q8Q8+4mEfTuQRbE654ayO2zG8Pt6tQB+J3cGfaH2x32weF19E7Z2fJZ2PDy/0m78blSefBKR+Dv1WIY9UlcYfODV0D1P3H78P5lvPEEcODyi2C07Etgve53aqLttkuC7aJWY+7aVGDspWAo7zJcJ/LmZO3wUFVK75BSJPE7ux3lHbwq5yC8AuXNtFHlccBS5ljBOOZIVrTfc2EK4bdh3OBsTBrhElfr3wNXvN8NE4Hm3h+w5SMfjeVDFMfoRBSi5lMTi+ZrFJ7rnh4U6qUd/+lLFx3wFhE97v8PPO5D4/n0BN0F9xneCveh1GD1BNwg9xrdHPeiRGHkjjqC5UJGe+YvdSrkUmpD41NqYuUBNEHmaipS53M1WOihITvqvSBC7H4sTut9J/v3qzBG+dkyD/dqIr7tHiC+70csLu9duFn157Rl8++r/fToo///FKx+/vaf5/19mC7m7I0v5ReOYedmr33thq166zijs+w="),
+"format": 34896613399,
+"index_count": 144,
+"index_data": PackedByteArray("AAABAAIAAwAEAAUABgAHAAgACQAKAAsADAANAA4ADwAQABEAEgATABQAFQAWABcAGAAZABoAGwAcAB0AHgAfACAAIQAiACMAJAAlACYAJwAoACkAKgArACwALQAuAC8AMAAxADIAMwA0ADUANgA3ADgAOQA6ADsAPAA9AD4APwBAAEEAQgBDAEQARQBGAEcASABJAEoASwBMAE0ATgBMAEsATABOAE8AUABRAFIAUwBUAFUAVgBXAFgAWQBaAFsAXABdAF4AXwBgAGEAYgBjAGQAZQBmAGcAaABpAGoAawBsAG0AbgBvAHAAcQByAHMAdAB1AHYAdwB4AHkAegB7AHwAfQB+AH8AgACBAIIAgwCEAIUAhgCHAIgAiQCKAIsA"),
+"material": SubResource("StandardMaterial3D_4smx6"),
+"name": "mat10",
+"primitive": 3,
+"uv_scale": Vector4(0.3575218, 2.1285474, 0, 0),
+"vertex_count": 140,
+"vertex_data": PackedByteArray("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")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_d7ypa")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uyujk"]
+resource_name = "mat10"
+albedo_color = Color(0.26141882, 0.61479455, 0.2781184, 1)
+emission_enabled = true
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_0duyx"]
+_surfaces = [{
+"aabb": AABB(-0.4049567, -0.5255519, -0.4610593, 0.89529896, 0.6557057, 0.8480404),
+"format": 34896613377,
+"index_count": 144,
+"index_data": PackedByteArray("AAABAAIAAQADAAIABAACAAMAAwABAAUABgAEAAMABQAGAAMAAgAEAAcAAAACAAcACAAFAAEAAAAIAAEABQAIAAkACgAFAAkABgAFAAoACQAIAAsACwAKAAkAAAAMAAgACwAIAAwADQAGAAoACgALAA0ADgALAAwAAAAOAAwADQALAA8ACwAOAA8AEAAPAA4AAAAQAA4AEQANAA8ADwAQABEAAAASABAAEgARABAAAAATABIADQARABQAFAAGAA0AEQASABUAFAARABUAEwAVABIABgAUABYAFgAEAAYAFwAUABUAFAAXABYAFQATABcABAAWABgAFgAXABgAGAAHAAQAGQAXABMAFwAZABgABwAYABkAAAAZABMAAAAHABkA"),
+"name": "mat10",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 26,
+"vertex_data": PackedByteArray("S2v//26HAAB6e180qvsAANIxxAl89QAAEDTZAuTyAADpGtIjBrAAAJ97DC2v+AAAFVuyO267AADOF90qx7AAAFDENg///wAAAcKeCP78AAA7moE+w7oAAPXXWizprwAAvNqnM5qwAAA/rR07NHsAAP//OhrIbgAA3vtEFKFvAACCt4YtSTkAAOK1fCYvPAAArH0tCAAAAACuPEkkhTUAANp5NjaWVAAAcn6BAbEDAAASR5I2SHwAALE+cR1sOAAAlgMAAINiAAAAADoGqmAAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_btm8s"]
+resource_name = "Christmas Tree by Alex Safayan - fO1vTvI0QIc_mesh558281359"
+_surfaces = [{
+"aabb": AABB(-0.4049567, -0.5255519, -0.4610593, 0.89529896, 0.6557057, 0.8480404),
+"attribute_data": PackedByteArray("WPS64zS/PuegxmLqZpPb5POUtORYgl/ib85/4OurKeidw8bnUpWv3nCaD+ZGtXzm2z5244Jt9+mec/HmljTs5WlpY+kPfNnmVScV9RluqPZyYpDzRS7r+Ilo8fbbZ0nzWf+G7W2/H+nkwifs//+16jfDmOkjuKzsc/3O5cm0N+cIyEHpZJpF4+2HT+FFh4vheUFD4+4nx+QnKfjkYix35hgYrui4GdHohimq5AkcrufsHb/ngRrU550Y5uqOGt/q2pP//yeqH/6iqPj9YiFP8TYuxfPOL6HzCb1P7mPCF+t8wCXrasbD7X+5HesLuEfrJVhT7jBdyuvJSKHszWA+7TVOTOxwUe/uPlnf6tFLCe14YTzt+kqu6ktVGu1VX6nqwkte7GNhIey2U/7pElUc6n5fEu6iZZzrskSk6yNLF+6tgmHiO5W45K2DKuIujAXhbJ4D47Kf0+LxJ8LkfkE+4zxB/+J4G0vmXTFX5GcwIOQuHkTnVSxN5KUqLeSDGOnqYBrY53gYyucgwNn8fq5l/8yvlf8RM3r24SCj9Egfx/Scxfrq/MA37u7CPe5muJ7roMRS7oDGQO6+QmHoLzjI6lRPHevTXq7nMEnn56VVp+r1SJbogz/p6ppaAetpP8DrPkoj7n9a2esjTWTvOGFw7lFTCuwkRkbvHVhl8Dlb+exua5nu9GQP7AxQFu6DYMPvdmx37Q5R+OxgY0TpuE0U6SVUA+wtbHbrXGEU6RxS0us="),
+"format": 34896613399,
+"index_count": 144,
+"index_data": PackedByteArray("AAABAAIAAwAEAAUABgAHAAgACQAKAAsADAANAA4ADwAQABEAEgATABQAFQAWABcAGAAZABoAGwAcAB0AHgAfACAAIQAiACMAJAAlACYAJwAoACkAKgArACwALQAuAC8AMAAxADIAMwA0ADUANgA3ADgAOQA6ADsAPAA9AD4APwBAAEEAQgBDAEQARQBGAEcASABJAEoASwBMAE0ATgBMAEsATABOAE8AUABRAFIAUwBUAFUAVgBXAFgAWQBaAFsAXABdAF4AXwBgAGEAYgBjAGQAZQBmAGcAaABpAGoAawBsAG0AbgBvAHAAcQByAHMAdAB1AHYAdwB4AHkAegB7AHwAfQB+AH8AgACBAIIAgwCEAIUAhgCHAIgAiQCKAIsA"),
+"material": SubResource("StandardMaterial3D_uyujk"),
+"name": "mat10",
+"primitive": 3,
+"uv_scale": Vector4(0.2778982, 2.1914864, 0, 0),
+"vertex_count": 140,
+"vertex_data": PackedByteArray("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")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_0duyx")
 
 [node name="Winter" type="Node3D" unique_id=1277161924]
 
@@ -102,10 +175,6 @@ mesh = SubResource("ArrayMesh_pbgs7")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="IslandRoot/IslandBase/StaticBody3D" unique_id=2092143515]
 shape = SubResource("ConcavePolygonShape3D_g3n1q")
 
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="IslandRoot" unique_id=2141294260]
-transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 0, 0.25213665, 0)
-mesh = SubResource("BoxMesh_pbgs7")
-
 [node name="Root Scene" parent="IslandRoot" unique_id=1728976616 instance=ExtResource("1_g3n1q")]
 transform = Transform3D(0.35, 0, 0, 0, 0.35, 0, 0, 0, 0.35, -0.07274455, -0.13439834, 0.7134701)
 
@@ -113,13 +182,13 @@ transform = Transform3D(0.35, 0, 0, 0, 0.35, 0, 0, 0, 0.35, -0.07274455, -0.1343
 surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
 
 [node name="Root Scene2" parent="IslandRoot" unique_id=481073464 instance=ExtResource("1_g3n1q")]
-transform = Transform3D(0.198017, 0, 0.28859878, 0, 0.35, 0, -0.28859878, 0, 0.198017, 0.7, -0.255, 0.4)
+transform = Transform3D(0.198017, 0, 0.28859878, 0, 0.35, 0, -0.28859878, 0, 0.198017, 0.47681177, -0.255, 0.66369116)
 
 [node name="PineTree_Snow_4" parent="IslandRoot/Root Scene2/RootNode" parent_id_path=PackedInt32Array(481073464, 1049707548) index="0" unique_id=2026778741]
 surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
 
 [node name="Root Scene6" parent="IslandRoot" unique_id=854862043 instance=ExtResource("1_g3n1q")]
-transform = Transform3D(0.3059819, 0, -0.16992661, 0, 0.35, 0, 0.16992661, 0, 0.3059819, 0.32955134, -0.2766264, -0.05422932)
+transform = Transform3D(0.3059819, 0, -0.16992661, 0, 0.35, 0, 0.16992661, 0, 0.3059819, 0.6405481, -0.2766264, -0.047092065)
 
 [node name="PineTree_Snow_4" parent="IslandRoot/Root Scene6/RootNode" parent_id_path=PackedInt32Array(854862043, 1049707548) index="0" unique_id=2026778741]
 surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
@@ -137,7 +206,7 @@ transform = Transform3D(0.3491526, 0, 0.02434051, 0, 0.35, 0, -0.02434051, 0, 0.
 surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
 
 [node name="Root Scene5" parent="IslandRoot" unique_id=1682807530 instance=ExtResource("1_g3n1q")]
-transform = Transform3D(-0.13114557, 0, -0.32450092, 0, 0.35, 0, 0.32450092, 0, -0.13114557, -0.3597939, -0.2769528, -0.47741067)
+transform = Transform3D(-0.13114557, 0, -0.32450092, 0, 0.35, 0, 0.32450092, 0, -0.13114557, -0.44893035, -0.2769528, -0.49802077)
 
 [node name="PineTree_Snow_4" parent="IslandRoot/Root Scene5/RootNode" parent_id_path=PackedInt32Array(1682807530, 1049707548) index="0" unique_id=2026778741]
 surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
@@ -148,7 +217,25 @@ transform = Transform3D(-0.13114557, 0, -0.32450092, 0, 0.35, 0, 0.32450092, 0, 
 [node name="PineTree_Snow_4" parent="IslandRoot/Root Scene7/RootNode" parent_id_path=PackedInt32Array(1553075445, 1049707548) index="0" unique_id=2026778741]
 surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
 
+[node name="Root Scene8" parent="IslandRoot" unique_id=794396419 instance=ExtResource("1_g3n1q")]
+transform = Transform3D(-0.13114557, 0, -0.32450092, 0, 0.35, 0, 0.32450092, 0, -0.13114557, 0.50966275, -0.27695292, -0.61979103)
+
+[node name="PineTree_Snow_4" parent="IslandRoot/Root Scene8/RootNode" parent_id_path=PackedInt32Array(794396419, 1049707548) index="0" unique_id=2026778741]
+surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
+
+[node name="Christmas Tree by Alex Safayan - fO1vTvI0QIc" parent="IslandRoot" unique_id=1967822472 instance=ExtResource("2_vm45v")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0.077795744, 0.4205389, -0.17958616)
+
+[node name="group615263083" parent="IslandRoot/Christmas Tree by Alex Safayan - fO1vTvI0QIc" index="14" unique_id=1161980211]
+mesh = SubResource("ArrayMesh_g4ovg")
+
+[node name="group558281359" parent="IslandRoot/Christmas Tree by Alex Safayan - fO1vTvI0QIc" index="17" unique_id=44348670]
+mesh = SubResource("ArrayMesh_btm8s")
+
 [node name="Base" parent="." unique_id=1124491193 instance=ExtResource("1_6tqpy")]
+
+[node name="Root Scene" parent="." unique_id=782110887 instance=ExtResource("3_pbgs7")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, -0.08920354, 0.18134025, 0.21218857)
 
 [editable path="IslandRoot/Root Scene"]
 [editable path="IslandRoot/Root Scene2"]
@@ -157,3 +244,5 @@ surface_material_override/1 = SubResource("StandardMaterial3D_nv880")
 [editable path="IslandRoot/Root Scene4"]
 [editable path="IslandRoot/Root Scene5"]
 [editable path="IslandRoot/Root Scene7"]
+[editable path="IslandRoot/Root Scene8"]
+[editable path="IslandRoot/Christmas Tree by Alex Safayan - fO1vTvI0QIc"]
