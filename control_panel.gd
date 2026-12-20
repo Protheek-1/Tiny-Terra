@@ -2,6 +2,7 @@ extends Panel
 @export var sun_light: DirectionalLight3D
 @export var world_env: WorldEnvironment
 @onready var time_slider: HSlider = $TimeSlider
+@onready var season_selection: OptionButton = $SeasonSelection
 var _hours: Array[float] = [0.0, 5.0, 6.5, 12.0, 17.5, 19.5, 24.0]
 
 var _sky_top_colors: Array[Color] = [
@@ -33,11 +34,15 @@ var _light_colors: Array[Color] = [
 ]
 var _light_energies: Array[float] = [0.48, 0.75, 0.95, 1.05, 0.95, 0.75, 0.48]
 
+
 func _ready() -> void:
+	time_slider.value = GlobalState.current_time
+	$SeasonSelection.selected = GlobalState.selected_season
 	time_slider.value_changed.connect(_on_time_changed)
 	_on_time_changed(time_slider.value)
 
 func _on_time_changed(hour: float) -> void:
+	GlobalState.current_time = hour
 	if sun_light:
 		var day_t := clampf((hour - 6.0) / 12.0, 0.0, 1.0)
 		var pitch_deg := lerpf(15.0, -38.0, sin(day_t * PI))
@@ -67,3 +72,11 @@ func _sample_float(vals: Array[float], hour: float) -> float:
 			var local_t := inverse_lerp(_hours[i], _hours[i + 1], hour)
 			return lerpf(vals[i] ,vals[i+1], local_t)
 	return vals[-1]
+
+func _on_season_selection_item_selected(index: int) -> void:
+	GlobalState.selected_season = index
+	match index:
+		0: get_tree().change_scene_to_file("res://spring.tscn")
+		1: get_tree().change_scene_to_file("res://summer.tscn")
+		2: get_tree().change_scene_to_file("res://autumn.tscn")
+		3: get_tree().change_scene_to_file("res://winter.tscn")
