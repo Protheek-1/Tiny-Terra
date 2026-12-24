@@ -10,3 +10,6 @@ I love the floating islands of terra so I decided to make my own version of them
 Simply click on the itch.io link, download the here.zip, extract and then run the exe, you can then explore and run the application.
 https://protheek.itch.io/tiny-terra
 have fun!!!!!
+
+credits:
+poly.pizza for a bunch of the individual assets that I used to make the islands, came in clutch
